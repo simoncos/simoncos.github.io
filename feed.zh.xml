@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>simoncos RSS (中文)</title><link>https://simoncos.github.io/</link><description>中文文章订阅</description><language>zh-CN</language><generator>generate_blog_pages.py</generator><lastBuildDate>Sun, 29 Nov 2026 09:56:21 +0800</lastBuildDate><atom:link href="https://simoncos.github.io/feed.zh.xml" rel="self" type="application/rss+xml" /><item><title>双手离开键盘</title><link>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</link><guid>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</guid><pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>双手离开键盘</h1>
-<p>搬到深圳第三天，我的工作模式发生了又一次大跃进，解锁了90%+语音输入的形式与我的不同 agents 交互。剩下的痛点变成如何双手脱离键盘和触摸板，真正做到以任何（物理）姿势工作。在室内 MacBook 的收音效果已经挺好，那么关键就在于如何远程通过热键与 harness 的 GUI 做交互。</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>simoncos RSS (中文)</title><link>https://simoncos.github.io/</link><description>中文文章订阅</description><language>zh-CN</language><generator>generate_blog_pages.py</generator><lastBuildDate>Sun, 29 Nov 2026 10:18:22 +0800</lastBuildDate><atom:link href="https://simoncos.github.io/feed.zh.xml" rel="self" type="application/rss+xml" /><item><title>双手离开键盘</title><link>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</link><guid>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</guid><pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>双手离开键盘</h1>
+<p>搬到深圳第三天，我的工作模式发生了又一次大跃进，解锁了以90%+语音输入的形式与我的不同 agents 交互。剩下的痛点变成如何双手脱离键盘和触摸板，真正做到以任何（物理）姿势工作。在室内 MacBook 的收音效果已经挺好，那么关键就在于如何远程通过热键与 harness 的 GUI 做交互。</p>
 <p>我想起了之前在小红书上看的只有两三个键的 vibe 键盘，乖乖，原本觉得是段子，但现在发现是有道理的。于是淘宝了一个几十块的三键可自定义键盘（硬件是翰林阅 / HanLinYue Free3，made in Shenzhen, used in Shenzhen），和 Grok Bot 吭哧一通研究搞定。三个键分别是：Command+Tab（保证了两个主要harness的来回切换）、Dictate（语音转文字输入）和 Enter（去吧皮卡丘）。</p>
 <figure>
 <img alt="淘宝上的翰林阅 Free3：手持的橙色三键键盘，三颗键叠成一列，背景是房间和电视上的 Grok Bot 对话" decoding="async" height="1140" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/free3-handheld.jpg" width="1520"/>
@@ -8,7 +8,7 @@
 </figure>
 <p>一开始想得过于简单，做的过程中才发现，键位远远不足。原来就算是语音输入、只限控制两种 harness，日常也有这么多种交互动作：切换窗口和对话、开始和停止录音、tab 和删除、回车发送...合计了一下差不多 10 个常用操作。</p>
 <p>更麻烦的是，不同 harness 桌面 app 的快捷键支持参差不齐：Codex 虽然提供了大量可以自定义热键的功能，但因为内置了 Chromium 浏览器，抢走一部分键位组合。Grok Bot 则是不支持自定义任何快捷键，且部分内置键位没有文档。</p>
-<p>拿 Dictate 来说：Grok Bot 官方的 Dictate 是 Command+D，在应用里改不了。Codex 的 Dictate 是 Command+Shift+D。我用 Karabiner-Elements 加了一条规则，只有 Grok Bot 在前台时，才把 Command+Shift+D 改成 Command+D。Codex 的上一条、下一条会话，改成了 Option+Up 和 Option+Down，与 Grok Bot 原生的会话键一致。</p>
+<p>拿 Dictate 来说：Grok Bot 官方的 Dictate 是 Command+D，在应用里改不了。Codex 的 Dictate 是 Command+Shift+D，支持自定义，但因为Chromium的关系无法改成 Command+D。</p>
 <p>但办法总比问题多，几个小时内我的 Mac 版无线 vibe 两套方案就成型了，第一套基于三键键盘 + iPhone，试用感觉不太满意，于是迅速做出了第二套：基于游戏机 Nintendo Switch 1 的 Joy-Con 控制器，满足了 80% 的需求，绝大部分操作兼容两个harness app，且作为游戏手柄，物理键位手感一流，支持长按、短按和 macro，还留着空余键位，真是爽歪歪。从此工作和游戏的边界进一步模糊了，这大概是一个 gamer+maker 的终极理想之一吧。</p>
 <figure>
 <img alt="现在的 Touch Portal Main：桌面端 v4.7 build 2 的 (main) 页，八个按钮是 Mission Control、App Windows、Space Left、Space Right、Scroll Up、Scroll Down、Tab 和 Edit，右侧是免费档的 4×2 和 Pro Upgrade 提示" decoding="async" height="888" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/touch-portal-desktop-main.jpg" width="1520"/>

@@ -7,7 +7,7 @@ description: 搬到深圳第三天，我的工作模式发生了又一次大跃�
 
 # 双手离开键盘
 
-搬到深圳第三天，我的工作模式发生了又一次大跃进，解锁了90%+语音输入的形式与我的不同 agents 交互。剩下的痛点变成如何双手脱离键盘和触摸板，真正做到以任何（物理）姿势工作。在室内 MacBook 的收音效果已经挺好，那么关键就在于如何远程通过热键与 harness 的 GUI 做交互。
+搬到深圳第三天，我的工作模式发生了又一次大跃进，解锁了以90%+语音输入的形式与我的不同 agents 交互。剩下的痛点变成如何双手脱离键盘和触摸板，真正做到以任何（物理）姿势工作。在室内 MacBook 的收音效果已经挺好，那么关键就在于如何远程通过热键与 harness 的 GUI 做交互。
 
 我想起了之前在小红书上看的只有两三个键的 vibe 键盘，乖乖，原本觉得是段子，但现在发现是有道理的。于是淘宝了一个几十块的三键可自定义键盘（硬件是翰林阅 / HanLinYue Free3，made in Shenzhen, used in Shenzhen），和 Grok Bot 吭哧一通研究搞定。三个键分别是：Command+Tab（保证了两个主要harness的来回切换）、Dictate（语音转文字输入）和 Enter（去吧皮卡丘）。
 
@@ -20,7 +20,7 @@ description: 搬到深圳第三天，我的工作模式发生了又一次大跃�
 
 更麻烦的是，不同 harness 桌面 app 的快捷键支持参差不齐：Codex 虽然提供了大量可以自定义热键的功能，但因为内置了 Chromium 浏览器，抢走一部分键位组合。Grok Bot 则是不支持自定义任何快捷键，且部分内置键位没有文档。
 
-拿 Dictate 来说：Grok Bot 官方的 Dictate 是 Command+D，在应用里改不了。Codex 的 Dictate 是 Command+Shift+D。我用 Karabiner-Elements 加了一条规则，只有 Grok Bot 在前台时，才把 Command+Shift+D 改成 Command+D。Codex 的上一条、下一条会话，改成了 Option+Up 和 Option+Down，与 Grok Bot 原生的会话键一致。
+拿 Dictate 来说：Grok Bot 官方的 Dictate 是 Command+D，在应用里改不了。Codex 的 Dictate 是 Command+Shift+D，支持自定义，但因为Chromium的关系无法改成 Command+D。
 
 但办法总比问题多，几个小时内我的 Mac 版无线 vibe 两套方案就成型了，第一套基于三键键盘 + iPhone，试用感觉不太满意，于是迅速做出了第二套：基于游戏机 Nintendo Switch 1 的 Joy-Con 控制器，满足了 80% 的需求，绝大部分操作兼容两个harness app，且作为游戏手柄，物理键位手感一流，支持长按、短按和 macro，还留着空余键位，真是爽歪歪。从此工作和游戏的边界进一步模糊了，这大概是一个 gamer+maker 的终极理想之一吧。
 
