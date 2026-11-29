@@ -82,6 +82,6 @@ Joy-Con 按在 Switch 上的方式双手握，不要横过来。映射只用 Mac
 
 同一套两页 Touch Portal 后来也可以单独用在 iPhone 上，不依赖 Free3，所以仓库里现在记着三套；这篇写的是头几个小时里成形的前两套。光标向左和向右不在这两套 iPhone 上，只在 Joy-Con 上。要在手机上加上这两颗键，就得为 Touch Portal Pro 付费。那也是一条走得通的路，目前没有买。
 
-我要强烈感谢那些让这件事成为可能的免费或开源工具。没有它们，AI 或许仍然可以烧掉更多 token，把东西做出来，但不会这么快。Karabiner-Elements 是开源的，源码在 [pqrs-org/Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements)。Touch Portal 我用的是官方免费档，它是商业软件的免费版本，不是开源。InputConfig 是 Mac App Store 上的应用，应用本身免费，源码在 [ryleighnewman/InputConfig](https://github.com/ryleighnewman/InputConfig)，以 MIT 许可公开。
+我要强烈感谢那些让这件事成为可能的免费或开源工具。没有它们，AI 或许仍然可以烧掉更多 token，把东西做出来，但不会这么快。Karabiner-Elements 是开源的，源码在 [pqrs-org/Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements)。Touch Portal 我用的是官方免费档，它是商业软件的免费版本，不是开源。InputConfig 是 Mac App Store 上的应用，应用本身免费，源码在 [ryleighnewman/InputConfig](https://github.com/ryleighnewman/InputConfig)，以 MIT 许可公开。也要感谢像是 Switch 这些硬件的设计者和制造者。
 
 这也许不是动手意义上最重要的事，但在世界观上非常重要：一个轮子，无论是 AI 做出来的，还是本来就存在的，都不是从虚空里来的。它背后的荣光，属于人类文明从古至今积累下来的工作。遥远的未来里，无论碳基还是硅基，都是这个文明低熵的延续。
