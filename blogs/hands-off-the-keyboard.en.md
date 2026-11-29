@@ -6,7 +6,7 @@ description: On the third day after moving to Shenzhen, my working mode made ano
 translation: Grok 4.7
 ---
 
-# Both Hands Off the Keyboard
+# Hands Off the Keyboard
 
 On the third day after moving to Shenzhen, my working mode made another great leap, unlocking 90%+ voice input as a way of interacting with my different agents. The remaining pain became how to get both hands off the keyboard and the trackpad, and actually work in any (physical) posture. Indoors, the MacBook's sound pickup is already quite good, so the key is how to remotely interact with the harness GUI through hotkeys.
 
