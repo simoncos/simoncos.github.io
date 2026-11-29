@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>simoncos RSS (中文)</title><link>https://simoncos.github.io/</link><description>中文文章订阅</description><language>zh-CN</language><generator>generate_blog_pages.py</generator><lastBuildDate>Sun, 29 Nov 2026 09:44:39 +0800</lastBuildDate><atom:link href="https://simoncos.github.io/feed.zh.xml" rel="self" type="application/rss+xml" /><item><title>双手离开键盘</title><link>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</link><guid>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</guid><pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>双手离开键盘</h1>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>simoncos RSS (中文)</title><link>https://simoncos.github.io/</link><description>中文文章订阅</description><language>zh-CN</language><generator>generate_blog_pages.py</generator><lastBuildDate>Sun, 29 Nov 2026 09:56:21 +0800</lastBuildDate><atom:link href="https://simoncos.github.io/feed.zh.xml" rel="self" type="application/rss+xml" /><item><title>双手离开键盘</title><link>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</link><guid>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</guid><pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>双手离开键盘</h1>
 <p>搬到深圳第三天，我的工作模式发生了又一次大跃进，解锁了90%+语音输入的形式与我的不同 agents 交互。剩下的痛点变成如何双手脱离键盘和触摸板，真正做到以任何（物理）姿势工作。在室内 MacBook 的收音效果已经挺好，那么关键就在于如何远程通过热键与 harness 的 GUI 做交互。</p>
 <p>我想起了之前在小红书上看的只有两三个键的 vibe 键盘，乖乖，原本觉得是段子，但现在发现是有道理的。于是淘宝了一个几十块的三键可自定义键盘（硬件是翰林阅 / HanLinYue Free3，made in Shenzhen, used in Shenzhen），和 Grok Bot 吭哧一通研究搞定。三个键分别是：Command+Tab（保证了两个主要harness的来回切换）、Dictate（语音转文字输入）和 Enter（去吧皮卡丘）。</p>
 <figure>
@@ -13,6 +13,10 @@
 <figure>
 <img alt="现在的 Touch Portal Main：桌面端 v4.7 build 2 的 (main) 页，八个按钮是 Mission Control、App Windows、Space Left、Space Right、Scroll Up、Scroll Down、Tab 和 Edit，右侧是免费档的 4×2 和 Pro Upgrade 提示" decoding="async" height="888" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/touch-portal-desktop-main.jpg" width="1520"/>
 <figcaption>Touch Portal 桌面端</figcaption>
+</figure>
+<figure>
+<img alt="Touch Portal 的 iPhone 端：左侧是 Main 页，右侧是 Edit 页" decoding="async" height="2532" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/touch-portal-iphone-main-edit.png" width="2372"/>
+<figcaption>iPhone实际遥控界面</figcaption>
 </figure>
 <figure>
 <img alt="InputConfig 的布局视图：现在的 Joy-Con Macropad，20 条绑定，ZL 是光标向左、ZR 是光标向右且按住重复，L 和 R 仍是切换会话。界面属于第三方软件，部分标签被裁切" decoding="async" height="398" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/inputconfig-joy-con-macropad.jpg" width="603"/>

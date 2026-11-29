@@ -30,6 +30,11 @@ description: 搬到深圳第三天，我的工作模式发生了又一次大跃�
 </figure>
 
 <figure>
+<img src="assets/images/hands-off-the-keyboard/touch-portal-iphone-main-edit.png" alt="Touch Portal 的 iPhone 端：左侧是 Main 页，右侧是 Edit 页">
+<figcaption>iPhone实际遥控界面</figcaption>
+</figure>
+
+<figure>
 <img src="assets/images/hands-off-the-keyboard/inputconfig-joy-con-macropad.jpg" alt="InputConfig 的布局视图：现在的 Joy-Con Macropad，20 条绑定，ZL 是光标向左、ZR 是光标向右且按住重复，L 和 R 仍是切换会话。界面属于第三方软件，部分标签被裁切">
 <figcaption>InputConfig 里的 Joy-Con Macropad 布局视图</figcaption>
 </figure>
