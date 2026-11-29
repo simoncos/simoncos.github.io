@@ -1,6 +1,6 @@
 "use strict";
 // Article: reading progress, the contents list that follows the reader,
-// smooth jumps, footnote highlighting and a back-to-top button.
+// smooth jumps, footnote highlighting, image lightbox and back-to-top button.
 (function () {
     // "← Articles" returns to the list as the reader left it: the search
     // and topic live in the list's address (?q=, #topic-…), which is the
@@ -331,4 +331,139 @@
     }
     measure();
     update();
+})();
+// ---- Image lightbox ------------------------------------------------------
+(function () {
+    const images = Array.from(document.querySelectorAll('.post-content img[src], .post-content img[srcset]'))
+        .filter((image) => !image.closest('a, button, label, [role="button"]'));
+    if (!images.length)
+        return;
+    const dialog = document.createElement('dialog');
+    if (typeof dialog.showModal !== 'function')
+        return;
+    const root = document.documentElement;
+    const chinese = (root.dataset.pageLang || root.lang).startsWith('zh');
+    const labels = chinese ? {
+        viewer: '图片查看器', enlarge: '放大图片', viewport: '图片查看区域',
+        actual: '原始尺寸', fit: '适合屏幕', close: '关闭',
+        loading: '正在加载图片…', error: '无法加载图片。',
+    } : {
+        viewer: 'Image viewer', enlarge: 'Enlarge image', viewport: 'Image viewport',
+        actual: 'Actual size', fit: 'Fit to screen', close: 'Close',
+        loading: 'Loading image…', error: 'Image could not be loaded.',
+    };
+    dialog.className = 'article-lightbox';
+    dialog.lang = chinese ? 'zh-Hans' : 'en';
+    dialog.setAttribute('aria-label', labels.viewer);
+    const toolbar = document.createElement('div');
+    toolbar.className = 'article-lightbox-toolbar';
+    const zoom = document.createElement('button');
+    zoom.className = 'pill';
+    zoom.type = 'button';
+    const close = document.createElement('button');
+    close.className = 'pill';
+    close.type = 'button';
+    close.textContent = labels.close;
+    close.autofocus = true;
+    toolbar.append(zoom, close);
+    const stage = document.createElement('div');
+    stage.className = 'article-lightbox-stage';
+    stage.setAttribute('role', 'region');
+    stage.setAttribute('aria-label', labels.viewport);
+    const image = document.createElement('img');
+    const status = document.createElement('p');
+    status.setAttribute('role', 'status');
+    stage.append(image, status);
+    dialog.append(toolbar, stage);
+    document.body.append(dialog);
+    let trigger = null;
+    let actualWidth = 0;
+    function setActualSize(actual) {
+        stage.classList.toggle('is-actual-size', actual);
+        image.style.width = actual ? `${actualWidth}px` : '';
+        zoom.textContent = actual ? labels.fit : labels.actual;
+        stage.tabIndex = actual ? 0 : -1;
+        stage.scrollTo(0, 0);
+    }
+    function updateZoom() {
+        if (!dialog.open || image.hidden)
+            return;
+        const height = actualWidth * image.naturalHeight / image.naturalWidth;
+        zoom.disabled = stage.tabIndex < 0 && actualWidth <= stage.clientWidth && height <= stage.clientHeight;
+        if (zoom.disabled && document.activeElement === zoom)
+            close.focus();
+    }
+    function open(from) {
+        if (dialog.open)
+            return;
+        const source = from.getAttribute('src')?.trim() ? from.src : from.currentSrc;
+        if (!source)
+            return;
+        trigger = from;
+        setActualSize(false);
+        zoom.disabled = true;
+        image.hidden = true;
+        image.alt = from.alt;
+        status.textContent = labels.loading;
+        status.hidden = false;
+        dialog.showModal();
+        image.src = source;
+    }
+    image.addEventListener('load', () => {
+        if (!dialog.open)
+            return;
+        // ViewBox-only SVGs use the width recorded in the article.
+        const vector = /\.svg(?:[?#]|$)/i.test(image.src) || image.src.startsWith('data:image/svg+xml');
+        const declaredWidth = Number(trigger?.getAttribute('width')) || 0;
+        actualWidth = vector ? Math.max(image.naturalWidth, declaredWidth) : image.naturalWidth;
+        image.hidden = false;
+        status.hidden = true;
+        updateZoom();
+    });
+    image.addEventListener('error', () => { status.textContent = labels.error; });
+    window.addEventListener('resize', updateZoom);
+    zoom.addEventListener('click', () => {
+        setActualSize(stage.tabIndex !== 0);
+        updateZoom();
+    });
+    close.addEventListener('click', () => dialog.close());
+    const isBackdrop = (target) => target === dialog || target === stage;
+    let pressedBackdrop = false;
+    dialog.addEventListener('pointerdown', (event) => { pressedBackdrop = isBackdrop(event.target); });
+    dialog.addEventListener('click', (event) => {
+        if (pressedBackdrop && isBackdrop(event.target))
+            dialog.close();
+        pressedBackdrop = false;
+    });
+    dialog.addEventListener('close', () => {
+        if (dialog.open)
+            return;
+        image.removeAttribute('src');
+        trigger?.focus({ preventScroll: true });
+        trigger = null;
+    });
+    dialog.addEventListener('keydown', (event) => {
+        if (event.key !== 'Tab')
+            return;
+        const controls = zoom.disabled ? [close] : stage.tabIndex === 0 ? [zoom, close, stage] : [zoom, close];
+        const index = controls.indexOf(document.activeElement);
+        const next = event.shiftKey ? (index <= 0 ? controls.length - 1 : index - 1) : (index + 1) % controls.length;
+        event.preventDefault();
+        controls[next].focus();
+    });
+    images.forEach((from) => {
+        from.classList.add('article-image-trigger');
+        from.tabIndex = 0;
+        from.setAttribute('role', 'button');
+        from.setAttribute('aria-haspopup', 'dialog');
+        from.setAttribute('aria-label', from.alt ? `${labels.enlarge}: ${from.alt}` : labels.enlarge);
+        from.addEventListener('click', () => open(from));
+        from.addEventListener('keydown', (event) => {
+            if (event.key !== 'Enter' && event.key !== ' ')
+                return;
+            event.preventDefault();
+            if (!event.repeat)
+                open(from);
+        });
+    });
 })();

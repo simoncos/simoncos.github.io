@@ -4342,6 +4342,86 @@ h2.k {
     text-align: center;
 }
 
+.post-content .article-image-trigger {
+    cursor: zoom-in;
+    scroll-margin-block-start: calc(var(--hdr-h) + 8px);
+}
+
+:root:has(.article-lightbox[open]),
+body:has(> .article-lightbox[open]) {
+    overflow: hidden;
+}
+
+.article-lightbox {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 16px clamp(16px, 3vw, 36px);
+    overflow: hidden;
+    color: var(--ink);
+    background: var(--bg);
+    border: 0;
+}
+
+.article-lightbox::backdrop {
+    background: transparent;
+}
+
+.article-lightbox[open] {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 12px;
+}
+
+.article-lightbox-toolbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.article-lightbox-toolbar .pill {
+    min-height: 44px;
+}
+
+.article-lightbox-toolbar .pill:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.article-lightbox-stage {
+    display: flex;
+    overflow: hidden;
+    overscroll-behavior: contain;
+}
+
+.article-lightbox-stage:focus-visible {
+    outline-offset: -2px;
+}
+
+.article-lightbox-stage img,
+.article-lightbox-stage [role="status"] {
+    flex: none;
+    margin: auto;
+    max-height: 100%;
+}
+
+.article-lightbox-stage img {
+    border-radius: 12px;
+}
+
+.article-lightbox-stage.is-actual-size {
+    overflow: auto;
+}
+
+.article-lightbox-stage.is-actual-size img {
+    max-width: none;
+    max-height: none;
+}
+
 .post-content dt {
     font-weight: 600;
 }
