@@ -31,6 +31,10 @@ Still, there are always more ways than problems. Within a few hours, my two Mac 
 <figcaption>Touch Portal desktop</figcaption>
 </figure>
 
+<figure>
+<img src="assets/images/hands-off-the-keyboard/touch-portal-iphone-main-edit.png" alt="Touch Portal on iPhone: the Main page on the left and the Edit page on the right">
+<figcaption>The actual iPhone remote-control interface</figcaption>
+</figure>
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/inputconfig-joy-con-macropad.jpg" alt="InputConfig's layout view of the current Joy-Con Macropad: 20 bindings, ZL cursor left and ZR cursor right with key repeat, L and R still switching sessions. The interface is third-party software, and some labels are clipped">
