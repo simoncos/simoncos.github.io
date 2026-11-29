@@ -1,20 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 1180" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 1210" font-family="Helvetica, Arial, sans-serif">
   <title>Joy-Con Macropad, held like a Switch</title>
-  <desc>Labeled diagram of the frozen 28–29 November 2026 Joy-Con Macropad preset. The pair is held like a Switch, not sideways. Capture sits below the left directional buttons. Home sits below the right stick. Full action names are in the side panels. Unbound controls are gray. This is a diagram, not a desktop screenshot.</desc>
-  <rect width="1520" height="1180" fill="#f4f0ea"/>
+  <desc>Labeled diagram of the Joy-Con Macropad preset as of 29 November 2026. The pair is held like a Switch, not sideways. ZL is Cursor Left and ZR is Cursor Right, both with key repeat. Capture sits below the left directional buttons. Home sits below the right stick. Full action names are in the side panels. Unbound controls are gray. This is a diagram, not a desktop screenshot. InputConfig's layout view clips some labels; the side panels here are complete.</desc>
+  <rect width="1520" height="1210" fill="#f4f0ea"/>
   <text x="40" y="46" font-size="28" font-weight="700" fill="#1c1917">Joy-Con Macropad</text>
-  <text x="40" y="76" font-size="16" fill="#44403c">Hold the pair like a Switch, not sideways. Frozen 28–29 November 2026. InputConfig 1.11.</text>
-  <text x="40" y="100" font-size="14" fill="#57534e">Side panels are the complete labels. The in-app screenshot truncates some of them. Gray means unbound.</text>
+  <text x="40" y="76" font-size="16" fill="#44403c">Hold the pair like a Switch, not sideways. Live mapping 29 November 2026. InputConfig 1.11.</text>
+  <text x="40" y="100" font-size="14" fill="#57534e">Side panels are the complete labels. InputConfig's layout view clips some of them. Gray means unbound.</text>
 
   <!-- Left labels -->
   <rect x="32" y="124" width="448" height="900" rx="16" fill="#fff" stroke="#e4ddd4"/>
   <text x="52" y="158" font-size="18" font-weight="700" fill="#1d4f91">Left Joy-Con</text>
   <text x="52" y="182" font-size="13" fill="#57534e">Stick above the D-pad. Rail faces the middle.</text>
 
-  <text x="52" y="220" font-size="15" font-weight="700" fill="#8a8178">ZL — unbound</text>
-  <text x="52" y="252" font-size="15" font-weight="700" fill="#1c1917">L — Prev Session (Option+Up)</text>
-  <text x="52" y="284" font-size="15" font-weight="700" fill="#1c1917">Minus — Escape</text>
-  <text x="52" y="316" font-size="15" font-weight="700" fill="#8a8178">Stick click (L3) — unbound</text>
+  <text x="52" y="220" font-size="15" font-weight="700" fill="#1c1917">ZL — Cursor Left (Left Arrow)</text>
+  <text x="52" y="240" font-size="13" fill="#44403c">Key repeat on, same as B.</text>
+  <text x="52" y="268" font-size="15" font-weight="700" fill="#1c1917">L — Prev Session (Option+Up)</text>
+  <text x="52" y="300" font-size="15" font-weight="700" fill="#1c1917">Minus — Escape</text>
+  <text x="52" y="332" font-size="15" font-weight="700" fill="#8a8178">Stick click (L3) — unbound</text>
 
   <text x="52" y="390" font-size="15" font-weight="700" fill="#1c1917">Left stick and D-pad, same four chords</text>
   <text x="52" y="416" font-size="15" fill="#1c1917">Up — Mission Control (Control+Up)</text>
@@ -30,10 +31,11 @@
   <text x="1060" y="158" font-size="18" font-weight="700" fill="#9f2d2d">Right Joy-Con</text>
   <text x="1060" y="182" font-size="13" fill="#57534e">Face buttons above the stick. Rail faces the middle.</text>
 
-  <text x="1060" y="220" font-size="15" font-weight="700" fill="#8a8178">ZR — unbound</text>
-  <text x="1060" y="252" font-size="15" font-weight="700" fill="#1c1917">R — Next Session (Option+Down)</text>
-  <text x="1060" y="284" font-size="15" font-weight="700" fill="#1c1917">Plus — Enter (Return)</text>
-  <text x="1060" y="316" font-size="15" font-weight="700" fill="#8a8178">Stick click (R3) — unbound</text>
+  <text x="1060" y="220" font-size="15" font-weight="700" fill="#1c1917">ZR — Cursor Right (Right Arrow)</text>
+  <text x="1060" y="240" font-size="13" fill="#44403c">Key repeat on, same as B.</text>
+  <text x="1060" y="268" font-size="15" font-weight="700" fill="#1c1917">R — Next Session (Option+Down)</text>
+  <text x="1060" y="300" font-size="15" font-weight="700" fill="#1c1917">Plus — Enter (Return)</text>
+  <text x="1060" y="332" font-size="15" font-weight="700" fill="#8a8178">Stick click (R3) — unbound</text>
 
   <text x="1060" y="390" font-size="15" font-weight="700" fill="#1c1917">X — Codex Dictate</text>
   <text x="1060" y="412" font-size="14" fill="#1c1917">Open ChatGPT.app, wait 400 ms,</text>
@@ -62,8 +64,8 @@
   <!-- Left controller -->
   <rect x="500" y="168" width="200" height="760" rx="78" fill="#3c7adf"/>
   <rect x="684" y="250" width="16" height="520" rx="5" fill="#1e4e96"/>
-  <rect x="545" y="196" width="110" height="34" rx="17" fill="#d9d3cc"/>
-  <text x="600" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#5c564f">ZL</text>
+  <rect x="545" y="196" width="110" height="34" rx="17" fill="#fff"/>
+  <text x="600" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1917">ZL</text>
   <rect x="545" y="240" width="110" height="34" rx="17" fill="#fff"/>
   <text x="600" y="262" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1917">L</text>
   <circle cx="645" cy="320" r="18" fill="#fff"/>
@@ -84,8 +86,8 @@
   <!-- Right controller -->
   <rect x="780" y="168" width="200" height="760" rx="78" fill="#e04b4b"/>
   <rect x="780" y="250" width="16" height="520" rx="5" fill="#8f2424"/>
-  <rect x="825" y="196" width="110" height="34" rx="17" fill="#d9d3cc"/>
-  <text x="880" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#5c564f">ZR</text>
+  <rect x="825" y="196" width="110" height="34" rx="17" fill="#fff"/>
+  <text x="880" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1917">ZR</text>
   <rect x="825" y="240" width="110" height="34" rx="17" fill="#fff"/>
   <text x="880" y="262" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1917">R</text>
   <circle cx="835" cy="320" r="18" fill="#fff"/>
@@ -113,5 +115,6 @@
 
   <text x="40" y="1062" font-size="14" fill="#1c1917">Emergency stop: hold Minus and Plus for 3 seconds (this still works if those buttons are remapped), or choose Deactivate on the menu-bar InputConfig icon.</text>
   <text x="40" y="1088" font-size="14" fill="#44403c">macOS does not report SL or SR, so they are not in this preset. Joy-Con motion is read when macOS reports it; this preset does not bind motion.</text>
-  <text x="40" y="1114" font-size="14" fill="#44403c">Primary picture of the in-app layout: joy-con-macropad-layout.png. Capture is below the left directional buttons. Home is below the right stick. That screenshot draws the same two unbound buttons along the bottom of its view.</text>
+  <text x="40" y="1114" font-size="14" fill="#44403c">InputConfig's layout view clips some labels at this window size, including ZR's repeat note, the Codex chord, and Space Right. The side panels here are the complete names.</text>
+  <text x="40" y="1140" font-size="14" fill="#44403c">This diagram is the 29 November mapping. The written keymap is authoritative. Capture and Home stay unbound. Stick-axis deadzone is 0.45.</text>
 </svg>
