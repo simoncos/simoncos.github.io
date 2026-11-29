@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 860" width="640" height="860" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, system-ui, sans-serif">
+  <title>Three keys were far from enough</title>
+  <desc>The three unchanged HanLinYue Free3 keys, Command+Tab, Dictate and Enter, beside the everyday actions that still added up to about ten common operations.</desc>
+  <rect width="640" height="860" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="639" height="859" fill="none" stroke="#e4e4e0"/>
+  <text x="32" y="52" font-size="26" font-weight="700" fill="#141414">Three keys were far from enough</text>
+  <text x="32" y="86" font-size="16" fill="#6b6b67">Even for two harnesses, everyday interaction was about ten</text>
+  <text x="32" y="110" font-size="16" fill="#6b6b67">common operations.</text>
+
+  <text x="32" y="156" font-size="15" font-weight="700" fill="#6b6b67">The cheap Taobao pad · HanLinYue Free3 · left unchanged</text>
+  <rect x="32" y="172" width="184" height="88" rx="14" fill="#f3f3f1" stroke="#141414" stroke-width="1.5"/>
+  <rect x="228" y="172" width="184" height="88" rx="14" fill="#f3f3f1" stroke="#141414" stroke-width="1.5"/>
+  <rect x="424" y="172" width="184" height="88" rx="14" fill="#f3f3f1" stroke="#141414" stroke-width="1.5"/>
+  <text x="124" y="222" text-anchor="middle" font-size="16" font-weight="700" fill="#141414">Command+Tab</text>
+  <text x="320" y="224" text-anchor="middle" font-size="20" font-weight="700" fill="#141414">Dictate</text>
+  <text x="516" y="224" text-anchor="middle" font-size="20" font-weight="700" fill="#141414">Enter</text>
+
+  <text x="32" y="302" font-size="15" font-weight="700" fill="#6b6b67">What everyday interaction still needed</text>
+
+  <g fill="#ffffff" stroke="#141414" stroke-width="1.25">
+    <rect x="32" y="320" width="284" height="64" rx="12"/>
+    <rect x="328" y="320" width="280" height="64" rx="12"/>
+    <rect x="32" y="396" width="284" height="64" rx="12"/>
+    <rect x="328" y="396" width="280" height="64" rx="12"/>
+    <rect x="32" y="472" width="284" height="64" rx="12"/>
+    <rect x="328" y="472" width="280" height="64" rx="12"/>
+    <rect x="32" y="548" width="284" height="64" rx="12"/>
+    <rect x="328" y="548" width="280" height="64" rx="12"/>
+  </g>
+  <g fill="#141414" font-size="18">
+    <text x="52" y="358">Switch harnesses</text>
+    <text x="348" y="358">Switch other apps</text>
+    <text x="52" y="434">Switch conversations</text>
+    <text x="348" y="434">Start recording</text>
+    <text x="52" y="510">Stop recording</text>
+    <text x="348" y="510">Tab</text>
+    <text x="52" y="586">Delete</text>
+    <text x="348" y="586">Enter to send</text>
+  </g>
+
+  <text x="32" y="660" font-size="16" fill="#6b6b67">Switching harnesses and switching other apps are separate.</text>
+  <text x="32" y="686" font-size="16" fill="#6b6b67">Starting and stopping recording are separate too.</text>
+  <text x="32" y="712" font-size="16" fill="#6b6b67">About ten common operations in total. Three keys do not cover them.</text>
+
+  <rect x="32" y="736" width="576" height="96" rx="14" fill="#fbe6d2"/>
+  <text x="52" y="768" font-size="16" font-weight="700" fill="#141414">Worse, shortcut support is uneven.</text>
+  <text x="52" y="794" font-size="15" fill="#141414">Codex offers many keybindings, but embedded Chromium</text>
+  <text x="52" y="816" font-size="15" fill="#141414">steals some combinations. Dictate is the example.</text>
+</svg>

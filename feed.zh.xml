@@ -1,5 +1,52 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>simoncos RSS (中文)</title><link>https://simoncos.github.io/</link><description>中文文章订阅</description><language>zh-CN</language><generator>generate_blog_pages.py</generator><lastBuildDate>Fri, 13 Nov 2026 10:43:24 +0800</lastBuildDate><atom:link href="https://simoncos.github.io/feed.zh.xml" rel="self" type="application/rss+xml" /><item><title>把一场旧梦变为影像：《虚无之花》制作记</title><link>https://simoncos.github.io/blogs/void-flower-making-of.html</link><guid>https://simoncos.github.io/blogs/void-flower-making-of.html</guid><pubDate>Tue, 20 Oct 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>把一场旧梦变为影像：《虚无之花》制作记</h1>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>simoncos RSS (中文)</title><link>https://simoncos.github.io/</link><description>中文文章订阅</description><language>zh-CN</language><generator>generate_blog_pages.py</generator><lastBuildDate>Sun, 29 Nov 2026 08:11:47 +0800</lastBuildDate><atom:link href="https://simoncos.github.io/feed.zh.xml" rel="self" type="application/rss+xml" /><item><title>双手离开键盘</title><link>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</link><guid>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</guid><pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>双手离开键盘</h1>
+<p>搬到深圳第三天，我的工作模式又跳了一档：不同的 harness、不同的 agent，90% 以上已经是语音输入。</p>
+<p>剩下的痛点变成了：怎样让双手同时离开键盘和触控板，并且真的能以任意的身体姿势把工作做完。</p>
+<p>在室内，MacBook 的麦克风已经相当好。关键是远程触发快捷键，去和这些 harness 的界面交互。</p>
+<p>我想起以前在小红书上看到过一种只有几颗键的 “vibe keyboard”。我起初觉得它有点像个段子，后来意识到它是说得通的。</p>
+<p>于是我在淘宝上买了一块便宜的、可以自定义快捷键的三键键盘，和 Grok Bot 一起把它弄明白了。三颗键是 Command+Tab、Dictate 和 Enter。硬件是翰林阅 / HanLinYue Free3。这三颗键我后来没有改。</p>
+<figure>
+<img alt="淘宝上的翰林阅 Free3：手持的橙色三键键盘，三颗键叠成一列，背景是房间和电视上的 Grok Bot 对话" decoding="async" height="1140" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/free3-handheld.jpg" width="1520"/>
+<figcaption>淘宝上的翰林阅 Free3，三颗键。背景是房间，电视上开着和 Grok Bot 的对话。</figcaption>
+</figure>
+<p>做的过程中我发现，三颗键远远不够。哪怕把语音输入限制在两个 harness 上，日常交互仍然需要很多动作：切换 harness 和其他应用，切换对话，开始和停止录音，Tab，Delete，用 Enter 发送。加起来大约十个常用操作。</p>
+<figure>
+<img alt="三颗键远远不够：Free3 上的 Command+Tab、Dictate 和 Enter，对上切换 harness、切换其他应用、切换对话、开始和停止录音、Tab、Delete、Enter 发送，大约十个常用操作" decoding="async" height="820" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/three-keys.zh.svg" width="640"/>
+<figcaption>三颗键，和日常那些动作。Dictate 在 Free3 上就叫 Dictate，我没有把它写成某一组具体的组合键。</figcaption>
+</figure>
+<p>更麻烦的是，不同 harness 的快捷键支持并不均匀。Codex 提供很多可自定义的键位，但因为它嵌入了一个 Chromium 浏览器，会抢走一些组合键，Dictate 就是一个例子。Grok Bot 不支持自定义任何快捷键，有些内置键也没有文档。不过，办法总比问题多。</p>
+<p>就这个 Dictate 的例子来说：Grok Bot 官方的 Dictate 是 Command+D，在应用里改不了。Codex 的 Dictate 是 Command+Shift+D。我用 Karabiner-Elements 加了一条规则，只有 Grok Bot 在前台时，才把 Command+Shift+D 改成 Command+D。Codex 的上一条、下一条会话，改成了 Option+Up 和 Option+Down，与 Grok Bot 原生的会话键一致。</p>
+<p>几个小时之内，两套 Mac 上的无线 “vibe” 方案成形了。第一套是三键键盘加 iPhone。我试了试，并不太满意，于是很快做了第二套：初代 Nintendo Switch 的 Joy-Con。这一套大约覆盖 80% 的需求，手感非常好，支持长按、短按和宏，还有空余键位。工作和玩又模糊了一点。这大概是玩家 + maker 的终极理想之一。</p>
+<p>手机那一半，用的是官方免费的 Touch Portal，两页，4×2。Touch Portal Pro 和 Stream Deck 考虑过，没有买。</p>
+<p>下面这张是做的过程中较早的一版 Main，不是仓库里现在的两页布局。</p>
+<figure>
+<img alt="较早的 Touch Portal Main：iPhone 截图，标题是 Touch Portal - Main，时间 21:43，八个按钮为 Mission Control、Space Left、Space Right、Tab、Prev Session、Next Session、Scroll Up、Scroll Down" decoding="async" height="2532" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/touch-portal-main-earlier.png" width="1170"/>
+<figcaption>做的过程中、还在改的一版 Touch Portal Main，时间显示 21:43。这一页是 Mission Control、Space Left、Space Right、Tab，以及 Prev Session、Next Session、Scroll Up、Scroll Down。它不是 <a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a> 里现在的布局。现在的 Main 是 Mission Control、App Windows、Space Left、Space Right、Scroll Up、Scroll Down、Tab 和 Edit；Dictate、Delete 和 Enter 在 Edit 页。</figcaption>
+</figure>
+<p>下面这张才是仓库里现在的 Main，桌面端看到的那一页。</p>
+<figure>
+<img alt="现在的 Touch Portal Main：桌面端 v4.7 build 2 的 (main) 页，八个按钮是 Mission Control、App Windows、Space Left、Space Right、Scroll Up、Scroll Down、Tab 和 Edit，右侧是免费档的 4×2 和 Pro Upgrade 提示" decoding="async" height="888" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/touch-portal-desktop-main.jpg" width="1520"/>
+<figcaption>仓库里现在的 Main。Touch Portal 桌面端 v4.7 build 2，页面 (main)。按钮是 Mission Control、App Windows、Space Left、Space Right、Scroll Up、Scroll Down、Tab 和 Edit。右侧是免费档的 4×2，以及 Pro Upgrade 的提示。右下角的 Device Not Connected，是手机还没刷新连上时常见的状态。</figcaption>
+</figure>
+<figure>
+<img alt="几个小时里的两条路：痛点是双手离开键盘和触控板、以任意姿势工作；第一套三键键盘加 iPhone，试过并不太满意；第二套是初代 Switch 的 Joy-Con，大约 80%，手感、长按短按和宏，还有空余键位" decoding="async" height="1080" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/two-paths.zh.svg" width="640"/>
+<figcaption>先是三键键盘加 iPhone，不太满意，于是很快是 Joy-Con。第三套不在这张图里。</figcaption>
+</figure>
+<p>Joy-Con 按在 Switch 上的方式双手握，不要横过来。映射只用 Mac App Store 上的官方 InputConfig 1.11（id 6777759147）。预设名叫 Joy-Con Macropad，18 条绑定。Command+Tab 只留在 Free3 上，Joy-Con 没有这组键。</p>
+<figure>
+<img alt="InputConfig 里的 Joy-Con Macropad：我自己的应用截图，双手按 Switch 握法的预设，18 条绑定，界面属于第三方软件" decoding="async" height="920" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/inputconfig-joy-con-macropad.jpg" width="1520"/>
+<figcaption>我这边 InputConfig 里的 Joy-Con Macropad。预设写的是双手、按 Switch 的握法，给 Grok Bot 和 Codex 用，18 条绑定。截这张的时候没有手柄连着。画面是 InputConfig 自己的界面，属于第三方软件。<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a> 的 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 覆盖仓库里的说明和预设，并不把这个界面重新许可为 CC BY 4.0。</figcaption>
+</figure>
+<figure>
+<img alt="同一预设的示意图，双手握法与 Switch 相同：左右手柄分列，侧栏写着完整键位，未绑定的键是灰色" decoding="async" height="1180" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/joy-con-macropad-diagram.svg" width="1520"/>
+<figcaption>同一预设的示意图，双手握法与 Switch 相同。原样引用，未改这张图。Simon（GitHub：<a href="https://github.com/simoncos">simoncos</a>），<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。紧急停止是按住 Minus 和 Plus 三秒。ZL、ZR、Capture、Home 和摇杆按下都空着。</figcaption>
+</figure>
+<p>特别让我满意的是：这两套方案的方向，都不是 AI 指出来的。两个都是我自己很快想到的，而且是同时想到的。iPhone 这边，是苹果的生态，加上我早先用 iPhone 当空调遥控的经验。Switch 这边，是我读过的改装帖，加上用 Switch、Xbox 手柄控制 Steam 的经验。这些想法来自我自己过去的经验和知识。AI 帮我快速迭代。几个小时里，我就有了两套真正能用的方案。</p>
+<p>配置是和 Grok Bot 一起改出来的。这篇短文也是在 Grok Bot 和 Infra Bot 的协助下起草的。方向不是它们指出来的。</p>
+<p>设计、配置流程和坑已经开源。欢迎试用，也欢迎提 PR：<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a>。署名 Simon（GitHub：<a href="https://github.com/simoncos">simoncos</a>），以 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权。</p>
+<p>同一套两页 Touch Portal 后来也可以单独用在 iPhone 上，不依赖 Free3，所以仓库里现在记着三套；这篇写的是头几个小时里成形的前两套。</p>
+<p>我要强烈感谢那些让这件事成为可能的免费或开源工具。没有它们，AI 或许仍然可以烧掉更多 token，把东西做出来，但不会这么快。Karabiner-Elements 是开源的，源码在 <a href="https://github.com/pqrs-org/Karabiner-Elements">pqrs-org/Karabiner-Elements</a>。Touch Portal 我用的是官方免费档，它是商业软件的免费版本，不是开源。InputConfig 是 Mac App Store 上的应用，应用本身免费，源码在 <a href="https://github.com/ryleighnewman/InputConfig">ryleighnewman/InputConfig</a>，以 MIT 许可公开。</p>
+<p>这也许不是动手意义上最重要的事，但在世界观上非常重要：一个轮子，无论是 AI 做出来的，还是本来就存在的，都不是从虚空里来的。它背后的荣光，属于人类文明从古至今积累下来的工作。遥远的未来里，无论碳基还是硅基，都是这个文明低熵的延续。</p>]]></description></item><item><title>把一场旧梦变为影像：《虚无之花》制作记</title><link>https://simoncos.github.io/blogs/void-flower-making-of.html</link><guid>https://simoncos.github.io/blogs/void-flower-making-of.html</guid><pubDate>Tue, 20 Oct 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>把一场旧梦变为影像：《虚无之花》制作记</h1>
 <figure class="film-embed">
 <div class="film-frame"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" data-poster="../gallery/film/assets/void-flower-poster.jpg" height="1080" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/8evBsYyWCjM?playsinline=1" title="The Flower of Nothingness · 虛無之花" width="1920"></iframe></div>
 <figcaption><span>无叙事字幕 · 建议戴耳机</span><span><a href="https://simoncos.github.io/gallery/film/void-flower.html?lang=zh">作品页面</a> · <a href="https://www.youtube.com/watch?v=8evBsYyWCjM" rel="noopener noreferrer" target="_blank">在 YouTube 观看 ↗</a></span></figcaption>
