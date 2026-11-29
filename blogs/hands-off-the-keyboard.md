@@ -56,16 +56,16 @@ description: 搬到深圳第三天，工作模式又跳了一档，90% 以上已
 <figcaption>先是三键键盘加 iPhone，不太满意，于是很快是 Joy-Con。第三套不在这张图里。</figcaption>
 </figure>
 
-Joy-Con 按在 Switch 上的方式双手握，不要横过来。映射只用 Mac App Store 上的官方 InputConfig 1.11（id 6777759147）。预设名叫 Joy-Con Macropad，18 条绑定。Command+Tab 只留在 Free3 上，Joy-Con 没有这组键。
+Joy-Con 按在 Switch 上的方式双手握，不要横过来。映射只用 Mac App Store 上的官方 InputConfig 1.11（id 6777759147）。预设名叫 Joy-Con Macropad，20 条绑定。Command+Tab 只留在 Free3 上，Joy-Con 没有这组键。
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/inputconfig-joy-con-macropad.jpg" alt="InputConfig 里的 Joy-Con Macropad：我自己的应用截图，双手按 Switch 握法的预设，18 条绑定，界面属于第三方软件">
-<figcaption>我这边 InputConfig 里的 Joy-Con Macropad。预设写的是双手、按 Switch 的握法，给 Grok Bot 和 Codex 用，18 条绑定。截这张的时候没有手柄连着，ZL 和 ZR 也还空着。现在的扳机不在这张截图里：ZL 是左方向键，ZR 是右方向键，按住会重复。画面是 InputConfig 自己的界面，属于第三方软件。<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a> 的 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 覆盖仓库里的说明和预设，并不把这个界面重新许可为 CC BY 4.0。</figcaption>
+<figcaption>我这边 InputConfig 里的 Joy-Con Macropad。预设写的是双手、按 Switch 的握法，给 Grok Bot 和 Codex 用。截这张的时候编辑器显示 18 条绑定，没有手柄连着，ZL 和 ZR 也还空着。现在的扳机是 ZL 左方向键、ZR 右方向键，按住会重复。L 和 R 仍是上一条、下一条会话。画面是 InputConfig 自己的界面，属于第三方软件。<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a> 的 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 覆盖仓库里的说明和预设，并不把这个界面重新许可为 CC BY 4.0。</figcaption>
 </figure>
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/joy-con-macropad-diagram.svg" alt="同一预设的示意图，双手握法与 Switch 相同：左右手柄分列，侧栏写着完整键位，未绑定的键是灰色">
-<figcaption>同一预设的示意图，双手握法与 Switch 相同。原样引用，未改这张图。Simon（GitHub：<a href="https://github.com/simoncos">simoncos</a>），<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。紧急停止是按住 Minus 和 Plus 三秒。图上 ZL、ZR、Capture、Home 和摇杆按下都空着。现在的扳机只加在 Joy-Con 上：ZL 是左方向键，ZR 是右方向键，按住会重复。L 和 R 仍是上一条、下一条会话。</figcaption>
+<figcaption>同一预设的示意图，双手握法与 Switch 相同。原样引用，未改这张图。Simon（GitHub：<a href="https://github.com/simoncos">simoncos</a>），<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。紧急停止是按住 Minus 和 Plus 三秒。这张图对应编辑器还显示 18 条绑定的时候。图上 ZL、ZR、Capture、Home 和摇杆按下都空着。现在的扳机只加在 Joy-Con 上：ZL 是左方向键，ZR 是右方向键，按住会重复。L 和 R 仍是上一条、下一条会话。</figcaption>
 </figure>
 
 光标向左、向右，现在只在 Joy-Con 上。L 和 R 仍是上一条、下一条会话（Option+Up / Option+Down）。ZL 是左方向键，光标向左；ZR 是右方向键，光标向右。按住会重复，和 B 上的 Delete 是同一个意思。iPhone 上的两套都没有这两颗键。官方免费的 Touch Portal 已经是竖屏两页 4×2。多出来的那一页，就是免费档允许的额外一页。再加第三页，或者把格子做大，都要 Touch Portal Pro。这两颗键我暂时不加到 iPhone 上。加上去就要为 Touch Portal Pro 付费，那也是一条走得通的路。Pro 没有买，Stream Deck 也没有买。
@@ -80,7 +80,7 @@ Joy-Con 按在 Switch 上的方式双手握，不要横过来。映射只用 Mac
 
 设计、配置流程和坑已经开源。欢迎试用，也欢迎提 PR：[mac-control-pad](https://github.com/simoncos/mac-control-pad)。署名 Simon（GitHub：[simoncos](https://github.com/simoncos)），以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。
 
-同一套两页 Touch Portal 后来也可以单独用在 iPhone 上，不依赖 Free3，所以仓库里现在记着三套；这篇写的是头几个小时里成形的前两套。光标向左和向右不在这两套 iPhone 上，只在 Joy-Con 上。要在手机上加上这两颗键，就得为 Touch Portal Pro 付费。那也是一条走得通的路，目前没有买。
+同一套两页 Touch Portal 后来也可以单独用在 iPhone 上，不依赖 Free3，所以仓库里现在记着三套；这篇写的是头几个小时里成形的前两套。
 
 我要强烈感谢那些让这件事成为可能的免费或开源工具。没有它们，AI 或许仍然可以烧掉更多 token，把东西做出来，但不会这么快。Karabiner-Elements 是开源的，源码在 [pqrs-org/Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements)。Touch Portal 我用的是官方免费档，它是商业软件的免费版本，不是开源。InputConfig 是 Mac App Store 上的应用，应用本身免费，源码在 [ryleighnewman/InputConfig](https://github.com/ryleighnewman/InputConfig)，以 MIT 许可公开。也要感谢像是 Switch 这些硬件的设计者和制造者。
 

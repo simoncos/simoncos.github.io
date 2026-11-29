@@ -14,13 +14,13 @@ The remaining pain became this: how to get both hands off the keyboard and the t
 
 Indoors, the MacBook's microphone is already quite good. The key is remotely triggering hotkeys, so I can interact with the harness GUIs.
 
-I remembered a few-key "vibe keyboard" I had seen on Xiaohongshu. At first I thought it was a bit. Then I realized it made sense.
+I remembered a few-key "vibe keyboard" I had seen on Xiaohongshu. At first I thought it was a bit of a joke. Then I realized it made sense.
 
 So I bought a cheap three-key customizable shortcut keyboard on Taobao, and figured it out with Grok Bot. The three keys are Command+Tab, Dictate, and Enter. The hardware is the HanLinYue Free3 (翰林阅). I left those three keys unchanged.
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/free3-handheld.jpg" alt="The HanLinYue Free3 from Taobao: an orange three-key keyboard held in one hand, with the room and a Grok Bot conversation on the TV behind it">
-<figcaption>The HanLinYue Free3 from Taobao. Three keys. The room is behind it, and the TV is a conversation with Grok Bot.</figcaption>
+<figcaption>The HanLinYue Free3 from Taobao. Three keys. The room is behind it, and the TV is showing a conversation with Grok Bot.</figcaption>
 </figure>
 
 While doing this I found that three keys were far from enough. Even limited to voice input for two harnesses, everyday interaction still needed many actions: switching harnesses and other apps, switching conversations, starting and stopping recording, Tab, Delete, and Enter to send. About ten common operations in total.
@@ -57,16 +57,16 @@ The next picture is the Main page as it stands in the repo, seen in the desktop 
 <figcaption>First the three-key keyboard plus an iPhone. I was not really satisfied, so the Joy-Con came quickly. The third setup is not in this figure.</figcaption>
 </figure>
 
-The Joy-Con pair is held as on a Switch, not sideways. The mapper is official InputConfig 1.11 from the Mac App Store only (id 6777759147). The preset is named Joy-Con Macropad, with 18 bindings. Command+Tab stays only on the Free3. The Joy-Con does not have that chord.
+The Joy-Con pair is held as on a Switch, not sideways. The mapper is official InputConfig 1.11 from the Mac App Store only (id 6777759147). The preset is named Joy-Con Macropad, with 20 bindings. Command+Tab stays only on the Free3. The Joy-Con does not have that chord.
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/inputconfig-joy-con-macropad.jpg" alt="Joy-Con Macropad in InputConfig: my own screenshot of the preset, a two-handed Switch-style mapping with 18 bindings. The interface is third-party software">
-<figcaption>Joy-Con Macropad in my copy of InputConfig. The preset is the two-handed, Switch-style mapping for Grok Bot and Codex, with 18 bindings. No controller was connected when I took this, and ZL and ZR were still unbound. The triggers as they are now are not in this screenshot: ZL is Left Arrow, ZR is Right Arrow, and they repeat while held. The picture is InputConfig's own interface, which is third-party software. The <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> terms of <a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a> cover the setup documentation and the preset files. They do not relicense that UI.</figcaption>
+<figcaption>Joy-Con Macropad in my copy of InputConfig. The preset is the two-handed, Switch-style mapping for Grok Bot and Codex. When I took this, the editor showed 18 bindings, no controller was connected, and ZL and ZR were still unbound. The triggers now are ZL as Left Arrow and ZR as Right Arrow, and they repeat while held. L and R are still previous and next session. The picture is InputConfig's own interface, which is third-party software. The <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> terms of <a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a> cover the setup documentation and the preset files. They do not relicense that UI.</figcaption>
 </figure>
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/joy-con-macropad-diagram.svg" alt="Labeled diagram of the same preset, held like a Switch: the two controllers side by side, complete labels in the side panels, unbound controls in gray">
-<figcaption>Labeled diagram of the same preset, held like a Switch. Used unchanged. Simon (GitHub: <a href="https://github.com/simoncos">simoncos</a>), <a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Emergency stop: hold Minus and Plus for 3 seconds. On this drawing, ZL, ZR, Capture, Home and the stick clicks are unbound. The triggers are on the Joy-Con only now: ZL is Left Arrow, ZR is Right Arrow, and they repeat while held. L and R are still previous and next session.</figcaption>
+<figcaption>Labeled diagram of the same preset, held like a Switch. Used unchanged. Simon (GitHub: <a href="https://github.com/simoncos">simoncos</a>), <a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Emergency stop: hold Minus and Plus for 3 seconds. This drawing is from when the editor showed 18 bindings. On this drawing, ZL, ZR, Capture, Home and the stick clicks are unbound. The triggers are on the Joy-Con only now: ZL is Left Arrow, ZR is Right Arrow, and they repeat while held. L and R are still previous and next session.</figcaption>
 </figure>
 
 Cursor left and cursor right are on the Joy-Con only now. L and R stay previous and next session (Option+Up / Option+Down). ZL is Left Arrow, cursor left; ZR is Right Arrow, cursor right. They repeat while held, the same idea as Delete on B. Neither iPhone setup has these two keys. The official free Touch Portal layout is already two portrait 4×2 pages. That extra page is the one extra page the free tier allows. A third page, or a larger grid, needs Touch Portal Pro. For now I am not adding these two buttons on the iPhone. Adding them would mean paying for Touch Portal Pro, and that is also a viable path. Pro was not purchased, and neither was Stream Deck.
@@ -81,7 +81,7 @@ I worked out the configuration with Grok Bot. This essay was also drafted with h
 
 The design, the configuration flow, and the pitfalls are already open-sourced. You are welcome to try them, and welcome to open PRs: [mac-control-pad](https://github.com/simoncos/mac-control-pad). Credit Simon (GitHub: [simoncos](https://github.com/simoncos)). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The same two-page Touch Portal layout can also be used on an iPhone alone, without the Free3, so the repo now documents three setups. This essay is about the first two, the ones that took shape within those few hours. Cursor left and cursor right are not on either iPhone setup. They are on the Joy-Con only. Putting these two keys on the phone would mean paying for Touch Portal Pro. That is also a viable path, and it has not been purchased.
+The same two-page Touch Portal layout can also be used on an iPhone alone, without the Free3, so the repo now documents three setups. This essay is about the first two, the ones that took shape within those few hours.
 
 I want to strongly thank the free or open-source tools that made this possible. Without them, AI might still have been able to burn more tokens and get something working, but it would not have been this fast. Karabiner-Elements is open source. The source is at [pqrs-org/Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements). The Touch Portal I used is the official free tier, a free version of a commercial app, not open source. InputConfig is a Mac App Store app. The app itself is free, and the source is public at [ryleighnewman/InputConfig](https://github.com/ryleighnewman/InputConfig) under the MIT license. I also want to thank the designers and manufacturers of hardware like the Switch.
 
