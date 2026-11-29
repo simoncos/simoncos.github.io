@@ -31,22 +31,22 @@ description: 搬到深圳第三天，我的工作模式发生了又一次大跃�
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/touch-portal-desktop-main.jpg" alt="现在的 Touch Portal Main：桌面端 v4.7 build 2 的 (main) 页，八个按钮是 Mission Control、App Windows、Space Left、Space Right、Scroll Up、Scroll Down、Tab 和 Edit，右侧是免费档的 4×2 和 Pro Upgrade 提示">
-<figcaption>Touch Portal 桌面端 v4.7 build 2，页面 (main)。按钮是 Mission Control、App Windows、Space Left、Space Right、Scroll Up、Scroll Down、Tab 和 Edit。右侧是免费档的 4×2，以及 Pro Upgrade 的提示。右下角的 Device Not Connected，是手机还没刷新连上时常见的状态。</figcaption>
+<figcaption>Touch Portal 桌面端</figcaption>
 </figure>
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/two-paths.zh.svg" alt="几个小时里的两条路：痛点是双手脱离键盘和触摸板、以任何（物理）姿势工作；第一套三键键盘加 iPhone，试用感觉不太满意；第二套是 Nintendo Switch 1 的 Joy-Con，满足了 80% 的需求，物理键位手感一流，长按短按和 macro，还留着空余键位">
-<figcaption>第一套基于三键键盘 + iPhone，试用感觉不太满意，于是迅速做出了第二套：Joy-Con。第三套不在这张图里。</figcaption>
+<figcaption>第一套基于三键键盘 + iPhone</figcaption>
 </figure>
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/inputconfig-joy-con-macropad.jpg" alt="InputConfig 的布局视图：现在的 Joy-Con Macropad，20 条绑定，ZL 是光标向左、ZR 是光标向右且按住重复，L 和 R 仍是切换会话。界面属于第三方软件，部分标签被裁切">
-<figcaption>我这边 InputConfig 里的 Joy-Con Macropad，现在的布局视图，20 条绑定。ZL 是光标向左（左方向键），按住会重复。ZR 是光标向右（右方向键），按住会重复。L 仍是上一条会话（Option+Up），R 仍是下一条会话（Option+Down）。这个窗口宽度下，有的标签会被 InputConfig 自己的布局视图裁掉，包括 ZR 的 “repeats while held”、Codex 的 Command+Shift+D，以及 Space Right 的 Control+Right。画面是 InputConfig 自己的界面，属于第三方软件。<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a> 的 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 覆盖仓库里的说明和预设，并不把这个界面重新许可为 CC BY 4.0。</figcaption>
+<figcaption>InputConfig 里的 Joy-Con Macropad 布局视图</figcaption>
 </figure>
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/joy-con-macropad-diagram.svg" alt="同一预设的示意图，双手握法与 Switch 相同：ZL 是 Cursor Left，ZR 是 Cursor Right，按住都会重复，未绑定的键是灰色">
-<figcaption>同一预设的示意图，双手握法与 Switch 相同。按 11 月 29 日的映射改过：ZL 是 Cursor Left（左方向键），ZR 是 Cursor Right（右方向键），按住都会重复。L 和 R 仍是上一条、下一条会话。Capture、Home 和摇杆按下仍空着。紧急停止是按住 Minus 和 Plus 三秒。Simon（GitHub：<a href="https://github.com/simoncos">simoncos</a>），<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</figcaption>
+<figcaption>同一预设的示意图，双手握法与 Switch 相同</figcaption>
 </figure>
 
 目前没有解决好的是输入框和整个窗口界面的焦点问题。如果窗口没有 focus，上滑下滑（scroll up / scroll down）其实是不行的。窗口有了焦点，聊天记录的滚动（Page Up / Page Down）在输入框没有焦点时更好用。没有既安全又自动的失焦。未来有待进一步探索。
