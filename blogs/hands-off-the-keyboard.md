@@ -60,13 +60,19 @@ Joy-Con 按在 Switch 上的方式双手握，不要横过来。映射只用 Mac
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/inputconfig-joy-con-macropad.jpg" alt="InputConfig 里的 Joy-Con Macropad：我自己的应用截图，双手按 Switch 握法的预设，18 条绑定，界面属于第三方软件">
-<figcaption>我这边 InputConfig 里的 Joy-Con Macropad。预设写的是双手、按 Switch 的握法，给 Grok Bot 和 Codex 用，18 条绑定。截这张的时候没有手柄连着。画面是 InputConfig 自己的界面，属于第三方软件。<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a> 的 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 覆盖仓库里的说明和预设，并不把这个界面重新许可为 CC BY 4.0。</figcaption>
+<figcaption>我这边 InputConfig 里的 Joy-Con Macropad。预设写的是双手、按 Switch 的握法，给 Grok Bot 和 Codex 用，18 条绑定。截这张的时候没有手柄连着，ZL 和 ZR 也还空着。现在的扳机不在这张截图里：ZL 是左方向键，ZR 是右方向键，按住会重复。画面是 InputConfig 自己的界面，属于第三方软件。<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a> 的 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 覆盖仓库里的说明和预设，并不把这个界面重新许可为 CC BY 4.0。</figcaption>
 </figure>
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/joy-con-macropad-diagram.svg" alt="同一预设的示意图，双手握法与 Switch 相同：左右手柄分列，侧栏写着完整键位，未绑定的键是灰色">
-<figcaption>同一预设的示意图，双手握法与 Switch 相同。原样引用，未改这张图。Simon（GitHub：<a href="https://github.com/simoncos">simoncos</a>），<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。紧急停止是按住 Minus 和 Plus 三秒。ZL、ZR、Capture、Home 和摇杆按下都空着。</figcaption>
+<figcaption>同一预设的示意图，双手握法与 Switch 相同。原样引用，未改这张图。Simon（GitHub：<a href="https://github.com/simoncos">simoncos</a>），<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。紧急停止是按住 Minus 和 Plus 三秒。图上 ZL、ZR、Capture、Home 和摇杆按下都空着。现在的扳机只加在 Joy-Con 上：ZL 是左方向键，ZR 是右方向键，按住会重复。L 和 R 仍是上一条、下一条会话。</figcaption>
 </figure>
+
+光标向左、向右，现在只在 Joy-Con 上。L 和 R 仍是上一条、下一条会话（Option+Up / Option+Down）。ZL 是左方向键，光标向左；ZR 是右方向键，光标向右。按住会重复，和 B 上的 Delete 是同一个意思。iPhone 上的两套都没有这两颗键。官方免费的 Touch Portal 已经是竖屏两页 4×2。多出来的那一页，就是免费档允许的额外一页。再加第三页，或者把格子做大，都要 Touch Portal Pro。这两颗键我暂时不加到 iPhone 上。加上去就要为 Touch Portal Pro 付费，那也是一条走得通的路。Pro 没有买，Stream Deck 也没有买。
+
+我们目前没有解决好的就是这个输入焦点问题。没有既安全又自动的失焦。聊天记录的滚动（Page Up / Page Down）在输入框没有焦点时更好用。要失焦，现在是先退出全屏，再点标题栏中间，避开红绿灯。Escape 不安全：它会关掉 Grok Bot 的菜单，也可能在 Codex 里拒绝一条审批。Shift+Esc 在 ChatGPT 是 Focus Input，在 Codex 是 Clear all unread indicators。Command+I 只是 Grok Bot 的 Focus prompt，三套方案都没有这个键。Codex 的 focusMainChat（Alt+L）不能可靠地聚焦输入框。听写不需要先聚焦输入框。
+
+这有点像在做 AI 时代的 Vim。但它只是中间方案：最后应该不再需要实体按键，也不需要外部控制器，而是走向多模态——不只是语音，也可能包含动作，以及一些视觉方案——甚至脑机接口。
 
 特别让我满意的是：这两套方案的方向，都不是 AI 指出来的。两个都是我自己很快想到的，而且是同时想到的。iPhone 这边，是苹果的生态，加上我早先用 iPhone 当空调遥控的经验。Switch 这边，是我读过的改装帖，加上用 Switch、Xbox 手柄控制 Steam 的经验。这些想法来自我自己过去的经验和知识。AI 帮我快速迭代。几个小时里，我就有了两套真正能用的方案。
 
@@ -74,7 +80,7 @@ Joy-Con 按在 Switch 上的方式双手握，不要横过来。映射只用 Mac
 
 设计、配置流程和坑已经开源。欢迎试用，也欢迎提 PR：[mac-control-pad](https://github.com/simoncos/mac-control-pad)。署名 Simon（GitHub：[simoncos](https://github.com/simoncos)），以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。
 
-同一套两页 Touch Portal 后来也可以单独用在 iPhone 上，不依赖 Free3，所以仓库里现在记着三套；这篇写的是头几个小时里成形的前两套。
+同一套两页 Touch Portal 后来也可以单独用在 iPhone 上，不依赖 Free3，所以仓库里现在记着三套；这篇写的是头几个小时里成形的前两套。光标向左和向右不在这两套 iPhone 上，只在 Joy-Con 上。要在手机上加上这两颗键，就得为 Touch Portal Pro 付费。那也是一条走得通的路，目前没有买。
 
 我要强烈感谢那些让这件事成为可能的免费或开源工具。没有它们，AI 或许仍然可以烧掉更多 token，把东西做出来，但不会这么快。Karabiner-Elements 是开源的，源码在 [pqrs-org/Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements)。Touch Portal 我用的是官方免费档，它是商业软件的免费版本，不是开源。InputConfig 是 Mac App Store 上的应用，应用本身免费，源码在 [ryleighnewman/InputConfig](https://github.com/ryleighnewman/InputConfig)，以 MIT 许可公开。
 
