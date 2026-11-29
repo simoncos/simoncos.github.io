@@ -1,6 +1,56 @@
 {
-  "last_updated": "2026-10-22",
+  "last_updated": "2026-11-29",
   "groups": [
+    {
+      "id": "hands-off-the-keyboard",
+      "date": "2026-11-29",
+      "tags": [
+        "hack",
+        "ai",
+        "life"
+      ],
+      "series": null,
+      "languages": {
+        "zh": {
+          "title": "双手离开键盘",
+          "file": "hands-off-the-keyboard.html",
+          "markdown": "hands-off-the-keyboard.md",
+          "excerpt": "搬到深圳第三天，我的工作模式发生了又一次大跃进，解锁了90%+语音输入的形式与我的不同 agents 交互。剩下的痛点变成如何双手脱离键盘和触摸板，真正做到以任何（物理）姿势工作。在室内 MacBook 的收音效果已经挺好，那么关键就在于如何远程通过热键与 harness 的 GUI...",
+          "description": "搬到深圳第三天，我的工作模式发生了又一次大跃进，解锁了90%+语音输入。剩下的痛点变成如何双手脱离键盘和触摸板；几个小时内两套方案就成型了。",
+          "updated": "2026-11-29",
+          "credits": [
+            {
+              "id": "owner",
+              "role": "author",
+              "label": "作者",
+              "name": "Che Zhao",
+              "kind": "person"
+            }
+          ],
+          "image": "blogs/assets/images/hands-off-the-keyboard/free3-handheld.jpg",
+          "available": true
+        },
+        "en": {
+          "title": "Both Hands Off the Keyboard",
+          "file": "hands-off-the-keyboard.en.html",
+          "markdown": "hands-off-the-keyboard.en.md",
+          "excerpt": "On the third day after moving to Shenzhen, my working mode made another great leap, unlocking 90%+ voice input as a way of interacting with my different agents. The remaining pain became how to get both hands off the keyboard and the trackpad, and actually work in any (physical) posture. Indoors, the MacBook's sound pickup is already quite good, so the key is how to remotely interact with the harness GUI through hotkeys.\nI remembered a two-or-three-key vibe keyboard I had seen earlier on Xiaohongshu. Wow — I originally thought it was a bit of a joke, but now I...",
+          "description": "On the third day after moving to Shenzhen, my working mode made another great leap, unlocking 90%+ voice input. The remaining pain became how to get both hands off the keyboard and the trackpad; within a few hours two setups had taken shape.",
+          "updated": "2026-11-29",
+          "credits": [
+            {
+              "id": "owner",
+              "role": "author",
+              "label": "Author",
+              "name": "Che Zhao",
+              "kind": "person"
+            }
+          ],
+          "image": "blogs/assets/images/hands-off-the-keyboard/free3-handheld.jpg",
+          "available": true
+        }
+      }
+    },
     {
       "id": "void-flower-making-of",
       "date": "2026-10-20",
