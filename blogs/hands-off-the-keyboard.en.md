@@ -30,15 +30,15 @@ While doing this I found that three keys were far from enough. Even limited to v
 <figcaption>Three keys, and the everyday actions. On the Free3 the key is called Dictate. I do not write it as some more specific chord.</figcaption>
 </figure>
 
-Worse, shortcut support is uneven across harnesses. Codex offers a lot of customizable keybindings, but because it embeds a Chromium browser it steals some combinations. Dictate is the example. Grok Bot does not support customizing any shortcuts, and some of its built-in keys are undocumented. Still, there are always more ways than problems.
+Worse, shortcut support is uneven across harnesses. Codex offers a lot of customizable keybindings, but because it embeds a Chromium browser it steals some combinations. Dictate is the example. Grok Bot does not support customizing any shortcuts, and some of its built-in keys are undocumented. Still, there are always more solutions than problems.
 
-On that Dictate example: Grok Bot's official Dictate is Command+D, and it cannot be changed in the app. Codex's Dictate is Command+Shift+D. I added a Karabiner-Elements rule that remaps Command+Shift+D to Command+D only when Grok Bot is frontmost. Codex's previous and next session were remapped to Option+Up and Option+Down, to match Grok Bot's native session keys.
+Take Dictate, for example: Grok Bot's official Dictate is Command+D, and it cannot be changed in the app. Codex's Dictate is Command+Shift+D. I added a Karabiner-Elements rule that remaps Command+Shift+D to Command+D only when Grok Bot is frontmost. Codex's previous and next session were remapped to Option+Up and Option+Down, to match Grok Bot's native session keys.
 
 Within a few hours, two wireless "vibe" setups on the Mac took shape. The first was the three-key keyboard plus an iPhone. I tried it and was not really satisfied, so I quickly made the second: Joy-Con controllers from a Nintendo Switch 1. That one covers about 80% of the need, has excellent physical feel, supports long press, short press and macros, and still has unused keys. Work and play blurred a bit further. It is probably one of the ultimate ideals of a gamer + maker.
 
 The iPhone half is the official free Touch Portal: two pages, 4×2. I considered Touch Portal Pro and Stream Deck, and did not buy them.
 
-The picture below is an earlier Main page from while this was being worked out. It is not the two-page layout now in the repo.
+The picture below is an earlier Main page from when this was being worked out. It is not yet the two-page layout now in the repo.
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/touch-portal-main-earlier.png" alt="An earlier Touch Portal Main page: an iPhone screenshot titled Touch Portal - Main at 21:43, with Mission Control, Space Left, Space Right, Tab, Prev Session, Next Session, Scroll Up and Scroll Down">
@@ -57,7 +57,7 @@ The next picture is the Main page as it stands in the repo, seen in the desktop 
 <figcaption>First the three-key keyboard plus an iPhone. I was not really satisfied, so the Joy-Con came quickly. The third setup is not in this figure.</figcaption>
 </figure>
 
-The Joy-Con pair is held as on a Switch, not sideways. The mapper is official InputConfig 1.11 from the Mac App Store only (id 6777759147). The preset is named Joy-Con Macropad, with 20 bindings. Command+Tab stays only on the Free3. The Joy-Con does not have that chord.
+The Joy-Con pair should be held in the Switch grip, both hands, not sideways. The mapper is official InputConfig 1.11 from the Mac App Store only (id 6777759147). The preset is named Joy-Con Macropad, with 20 bindings. Command+Tab stays only on the Free3. The Joy-Con does not have that chord.
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/inputconfig-joy-con-macropad.jpg" alt="Joy-Con Macropad in InputConfig: my own screenshot of the preset, a two-handed Switch-style mapping with 18 bindings. The interface is third-party software">

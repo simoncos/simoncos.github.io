@@ -31,13 +31,13 @@ description: 搬到深圳第三天，工作模式又跳了一档，90% 以上已
 
 更麻烦的是，不同 harness 的快捷键支持并不均匀。Codex 提供很多可自定义的键位，但因为它嵌入了一个 Chromium 浏览器，会抢走一些组合键，Dictate 就是一个例子。Grok Bot 不支持自定义任何快捷键，有些内置键也没有文档。不过，办法总比问题多。
 
-就这个 Dictate 的例子来说：Grok Bot 官方的 Dictate 是 Command+D，在应用里改不了。Codex 的 Dictate 是 Command+Shift+D。我用 Karabiner-Elements 加了一条规则，只有 Grok Bot 在前台时，才把 Command+Shift+D 改成 Command+D。Codex 的上一条、下一条会话，改成了 Option+Up 和 Option+Down，与 Grok Bot 原生的会话键一致。
+就拿 Dictate 来说：Grok Bot 官方的 Dictate 是 Command+D，在应用里改不了。Codex 的 Dictate 是 Command+Shift+D。我用 Karabiner-Elements 加了一条规则，只有 Grok Bot 在前台时，才把 Command+Shift+D 改成 Command+D。Codex 的上一条、下一条会话，改成了 Option+Up 和 Option+Down，与 Grok Bot 原生的会话键一致。
 
 几个小时之内，两套 Mac 上的无线 “vibe” 方案成形了。第一套是三键键盘加 iPhone。我试了试，并不太满意，于是很快做了第二套：初代 Nintendo Switch 的 Joy-Con。这一套大约覆盖 80% 的需求，手感非常好，支持长按、短按和宏，还有空余键位。工作和玩又模糊了一点。这大概是玩家 + maker 的终极理想之一。
 
 手机那一半，用的是官方免费的 Touch Portal，两页，4×2。Touch Portal Pro 和 Stream Deck 考虑过，没有买。
 
-下面这张是做的过程中较早的一版 Main，不是仓库里现在的两页布局。
+下面这张是做的过程中较早的一版 Main，还不是仓库里现在的两页布局。
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/touch-portal-main-earlier.png" alt="较早的 Touch Portal Main：iPhone 截图，标题是 Touch Portal - Main，时间 21:43，八个按钮为 Mission Control、Space Left、Space Right、Tab、Prev Session、Next Session、Scroll Up、Scroll Down">
@@ -56,7 +56,7 @@ description: 搬到深圳第三天，工作模式又跳了一档，90% 以上已
 <figcaption>先是三键键盘加 iPhone，不太满意，于是很快是 Joy-Con。第三套不在这张图里。</figcaption>
 </figure>
 
-Joy-Con 按在 Switch 上的方式双手握，不要横过来。映射只用 Mac App Store 上的官方 InputConfig 1.11（id 6777759147）。预设名叫 Joy-Con Macropad，20 条绑定。Command+Tab 只留在 Free3 上，Joy-Con 没有这组键。
+Joy-Con 要按 Switch 上的握法双手握，不要横过来。映射只用 Mac App Store 上的官方 InputConfig 1.11（id 6777759147）。预设名叫 Joy-Con Macropad，20 条绑定。Command+Tab 只留在 Free3 上，Joy-Con 没有这组键。
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/inputconfig-joy-con-macropad.jpg" alt="InputConfig 里的 Joy-Con Macropad：我自己的应用截图，双手按 Switch 握法的预设，18 条绑定，界面属于第三方软件">

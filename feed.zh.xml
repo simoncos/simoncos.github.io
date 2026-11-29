@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>simoncos RSS (中文)</title><link>https://simoncos.github.io/</link><description>中文文章订阅</description><language>zh-CN</language><generator>generate_blog_pages.py</generator><lastBuildDate>Sun, 29 Nov 2026 08:39:22 +0800</lastBuildDate><atom:link href="https://simoncos.github.io/feed.zh.xml" rel="self" type="application/rss+xml" /><item><title>双手离开键盘</title><link>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</link><guid>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</guid><pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>双手离开键盘</h1>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>simoncos RSS (中文)</title><link>https://simoncos.github.io/</link><description>中文文章订阅</description><language>zh-CN</language><generator>generate_blog_pages.py</generator><lastBuildDate>Sun, 29 Nov 2026 08:43:20 +0800</lastBuildDate><atom:link href="https://simoncos.github.io/feed.zh.xml" rel="self" type="application/rss+xml" /><item><title>双手离开键盘</title><link>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</link><guid>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</guid><pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>双手离开键盘</h1>
 <p>搬到深圳第三天，我的工作模式又跳了一档：不同的 harness、不同的 agent，90% 以上已经是语音输入。</p>
 <p>剩下的痛点变成了：怎样让双手同时离开键盘和触控板，并且真的能以任意的身体姿势把工作做完。</p>
 <p>在室内，MacBook 的麦克风已经相当好。关键是远程触发快捷键，去和这些 harness 的界面交互。</p>
@@ -15,10 +15,10 @@
 <figcaption>三颗键，和日常那些动作。Dictate 在 Free3 上就叫 Dictate，我没有把它写成某一组具体的组合键。</figcaption>
 </figure>
 <p>更麻烦的是，不同 harness 的快捷键支持并不均匀。Codex 提供很多可自定义的键位，但因为它嵌入了一个 Chromium 浏览器，会抢走一些组合键，Dictate 就是一个例子。Grok Bot 不支持自定义任何快捷键，有些内置键也没有文档。不过，办法总比问题多。</p>
-<p>就这个 Dictate 的例子来说：Grok Bot 官方的 Dictate 是 Command+D，在应用里改不了。Codex 的 Dictate 是 Command+Shift+D。我用 Karabiner-Elements 加了一条规则，只有 Grok Bot 在前台时，才把 Command+Shift+D 改成 Command+D。Codex 的上一条、下一条会话，改成了 Option+Up 和 Option+Down，与 Grok Bot 原生的会话键一致。</p>
+<p>就拿 Dictate 来说：Grok Bot 官方的 Dictate 是 Command+D，在应用里改不了。Codex 的 Dictate 是 Command+Shift+D。我用 Karabiner-Elements 加了一条规则，只有 Grok Bot 在前台时，才把 Command+Shift+D 改成 Command+D。Codex 的上一条、下一条会话，改成了 Option+Up 和 Option+Down，与 Grok Bot 原生的会话键一致。</p>
 <p>几个小时之内，两套 Mac 上的无线 “vibe” 方案成形了。第一套是三键键盘加 iPhone。我试了试，并不太满意，于是很快做了第二套：初代 Nintendo Switch 的 Joy-Con。这一套大约覆盖 80% 的需求，手感非常好，支持长按、短按和宏，还有空余键位。工作和玩又模糊了一点。这大概是玩家 + maker 的终极理想之一。</p>
 <p>手机那一半，用的是官方免费的 Touch Portal，两页，4×2。Touch Portal Pro 和 Stream Deck 考虑过，没有买。</p>
-<p>下面这张是做的过程中较早的一版 Main，不是仓库里现在的两页布局。</p>
+<p>下面这张是做的过程中较早的一版 Main，还不是仓库里现在的两页布局。</p>
 <figure>
 <img alt="较早的 Touch Portal Main：iPhone 截图，标题是 Touch Portal - Main，时间 21:43，八个按钮为 Mission Control、Space Left、Space Right、Tab、Prev Session、Next Session、Scroll Up、Scroll Down" decoding="async" height="2532" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/touch-portal-main-earlier.png" width="1170"/>
 <figcaption>做的过程中、还在改的一版 Touch Portal Main，时间显示 21:43。这一页是 Mission Control、Space Left、Space Right、Tab，以及 Prev Session、Next Session、Scroll Up、Scroll Down。它不是 <a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a> 里现在的布局。现在的 Main 是 Mission Control、App Windows、Space Left、Space Right、Scroll Up、Scroll Down、Tab 和 Edit；Dictate、Delete 和 Enter 在 Edit 页。</figcaption>
@@ -32,7 +32,7 @@
 <img alt="几个小时里的两条路：痛点是双手离开键盘和触控板、以任意姿势工作；第一套三键键盘加 iPhone，试过并不太满意；第二套是初代 Switch 的 Joy-Con，大约 80%，手感、长按短按和宏，还有空余键位" decoding="async" height="1080" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/two-paths.zh.svg" width="640"/>
 <figcaption>先是三键键盘加 iPhone，不太满意，于是很快是 Joy-Con。第三套不在这张图里。</figcaption>
 </figure>
-<p>Joy-Con 按在 Switch 上的方式双手握，不要横过来。映射只用 Mac App Store 上的官方 InputConfig 1.11（id 6777759147）。预设名叫 Joy-Con Macropad，20 条绑定。Command+Tab 只留在 Free3 上，Joy-Con 没有这组键。</p>
+<p>Joy-Con 要按 Switch 上的握法双手握，不要横过来。映射只用 Mac App Store 上的官方 InputConfig 1.11（id 6777759147）。预设名叫 Joy-Con Macropad，20 条绑定。Command+Tab 只留在 Free3 上，Joy-Con 没有这组键。</p>
 <figure>
 <img alt="InputConfig 里的 Joy-Con Macropad：我自己的应用截图，双手按 Switch 握法的预设，18 条绑定，界面属于第三方软件" decoding="async" height="920" loading="lazy" src="https://simoncos.github.io/blogs/assets/images/hands-off-the-keyboard/inputconfig-joy-con-macropad.jpg" width="1520"/>
 <figcaption>我这边 InputConfig 里的 Joy-Con Macropad。预设写的是双手、按 Switch 的握法，给 Grok Bot 和 Codex 用。截这张的时候编辑器显示 18 条绑定，没有手柄连着，ZL 和 ZR 也还空着。现在的扳机是 ZL 左方向键、ZR 右方向键，按住会重复。L 和 R 仍是上一条、下一条会话。画面是 InputConfig 自己的界面，属于第三方软件。<a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a> 的 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 覆盖仓库里的说明和预设，并不把这个界面重新许可为 CC BY 4.0。</figcaption>
