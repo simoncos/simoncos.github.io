@@ -15,8 +15,8 @@
           "title": "双手离开键盘",
           "file": "hands-off-the-keyboard.html",
           "markdown": "hands-off-the-keyboard.md",
-          "excerpt": "搬到深圳第三天，我的工作模式又跳了一档：不同的 harness、不同的 agent，90% 以上已经是语音输入。\n剩下的痛点变成了：怎样让双手同时离开键盘和触控板，并且真的能以任意的身体姿势把工作做完。\n在室内，MacBook 的麦克风已经相当好。关键是远程触发快捷键，去和这些 harness...",
-          "description": "搬到深圳第三天，工作模式又跳了一档，90% 以上已经是语音输入。剩下的痛点是让双手离开键盘和触控板；几个小时里两套无线方案成形了，方向是我自己想到的。",
+          "excerpt": "搬到深圳第三天，我的工作模式发生了又一次大跃进，解锁了90%+语音输入的形式与我的不同 harness / agents 交互。剩下的痛点变成如何双手脱离键盘和触摸板，真正做到以任何（物理）姿势工作。在室内 MacBook 的收音效果已经挺好，那么关键就在于如何远程通过热键与 harness GUI 做...",
+          "description": "搬到深圳第三天，我的工作模式发生了又一次大跃进，解锁了90%+语音输入。剩下的痛点变成如何双手脱离键盘和触摸板；几个小时内两套方案成型了，方向是我自己想到的。",
           "updated": "2026-11-29",
           "credits": [
             {
@@ -34,8 +34,8 @@
           "title": "Both Hands Off the Keyboard",
           "file": "hands-off-the-keyboard.en.html",
           "markdown": "hands-off-the-keyboard.en.md",
-          "excerpt": "On the third day after moving to Shenzhen, the way I work jumped again: across different harnesses and different agents, more than 90% was already voice input.\nThe remaining pain became this: how to get both hands off the keyboard and the trackpad, and actually work in any physical posture.\nIndoors, the MacBook's microphone is already quite good. The key is remotely triggering hotkeys, so I can interact with the harness GUIs.\nI remembered a few-key \"vibe keyboard\" I had seen on Xiaohongshu. At first I thought it was a bit of a joke. Then I realized it made sense.",
-          "description": "On the third day after moving to Shenzhen, the way I work jumped again, and more than 90% of it was already voice input. The remaining pain was getting both hands off the keyboard and trackpad. Within a few hours two wireless setups took shape, and the directions were my own.",
+          "excerpt": "On the third day after moving to Shenzhen, my working mode made another great leap, unlocking 90%+ voice input as a way of interacting with my different harnesses/agents. The remaining pain became how to get both hands off the keyboard and the trackpad, and actually work in any (physical) posture. Indoors, the MacBook's sound pickup is already quite good, so the key is how to remotely interact with the harness GUIs through hotkeys.\nI suddenly remembered a few-key vibe keyboard I had seen earlier on Xiaohongshu. Wow — I originally thought it was a bit of a joke, but now...",
+          "description": "On the third day after moving to Shenzhen, my working mode made another great leap, unlocking 90%+ voice input. The remaining pain became how to get both hands off the keyboard and the trackpad; within a few hours two setups took shape, and the directions were my own.",
           "updated": "2026-11-29",
           "credits": [
             {

@@ -2,38 +2,30 @@
 tags: hack, ai, life
 date: 2026-11-29
 updated: 2026-11-29
-description: 搬到深圳第三天，工作模式又跳了一档，90% 以上已经是语音输入。剩下的痛点是让双手离开键盘和触控板；几个小时里两套无线方案成形了，方向是我自己想到的。
+description: 搬到深圳第三天，我的工作模式发生了又一次大跃进，解锁了90%+语音输入。剩下的痛点变成如何双手脱离键盘和触摸板；几个小时内两套方案成型了，方向是我自己想到的。
 ---
 
 # 双手离开键盘
 
-搬到深圳第三天，我的工作模式又跳了一档：不同的 harness、不同的 agent，90% 以上已经是语音输入。
+搬到深圳第三天，我的工作模式发生了又一次大跃进，解锁了90%+语音输入的形式与我的不同 harness / agents 交互。剩下的痛点变成如何双手脱离键盘和触摸板，真正做到以任何（物理）姿势工作。在室内 MacBook 的收音效果已经挺好，那么关键就在于如何远程通过热键与 harness GUI 做交互。
 
-剩下的痛点变成了：怎样让双手同时离开键盘和触控板，并且真的能以任意的身体姿势把工作做完。
-
-在室内，MacBook 的麦克风已经相当好。关键是远程触发快捷键，去和这些 harness 的界面交互。
-
-我想起以前在小红书上看到过一种只有几颗键的 “vibe keyboard”。我起初觉得它有点像个段子，后来意识到它是说得通的。
-
-于是我在淘宝上买了一块便宜的、可以自定义快捷键的三键键盘，和 Grok Bot 一起把它弄明白了。三颗键是 Command+Tab、Dictate 和 Enter。硬件是翰林阅 / HanLinYue Free3。这三颗键我后来没有改。
+我一下想起了之前在小红书上看的只有几个键的 vibe 键盘，乖乖，原本觉得是段子，但现在发现是有道理的。于是淘宝了一个几十块的三键可自定义快捷键键盘，和 Grok Bot 吭哧一通研究，搞定了。三个键分别是：Command+Tab、Dictate 和 Enter。硬件是翰林阅 / HanLinYue Free3。这三颗键我后来没有改。
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/free3-handheld.jpg" alt="淘宝上的翰林阅 Free3：手持的橙色三键键盘，三颗键叠成一列，背景是房间和电视上的 Grok Bot 对话">
 <figcaption>淘宝上的翰林阅 Free3，三颗键。背景是房间，电视上开着和 Grok Bot 的对话。</figcaption>
 </figure>
 
-做的过程中我发现，三颗键远远不够。哪怕把语音输入限制在两个 harness 上，日常交互仍然需要很多动作：切换 harness 和其他应用，切换对话，开始和停止录音，Tab，Delete，用 Enter 发送。加起来大约十个常用操作。
+做的过程中才发现，键位远远不足，原来就算是语音输入，只限控制两种 harness，日常也有这么多种交互动作：harness 和其他 app 需要切换、对话需要切换、需要开始和停止录音、需要 tab 和删除、需要回车发送，合计了一下差不多 10 个常用操作。
 
 <figure>
-<img src="assets/images/hands-off-the-keyboard/three-keys.zh.svg" alt="三颗键远远不够：Free3 上的 Command+Tab、Dictate 和 Enter，对上切换 harness、切换其他应用、切换对话、开始和停止录音、Tab、Delete、Enter 发送，大约十个常用操作">
+<img src="assets/images/hands-off-the-keyboard/three-keys.zh.svg" alt="键位远远不足：Free3 上的 Command+Tab、Dictate 和 Enter，对上切换 harness、切换其他应用、切换对话、开始和停止录音、tab、删除、回车发送，差不多 10 个常用操作">
 <figcaption>三颗键，和日常那些动作。Dictate 在 Free3 上就叫 Dictate，我没有把它写成某一组具体的组合键。</figcaption>
 </figure>
 
-更麻烦的是，不同 harness 的快捷键支持并不均匀。Codex 提供很多可自定义的键位，但因为它嵌入了一个 Chromium 浏览器，会抢走一些组合键，Dictate 就是一个例子。Grok Bot 不支持自定义任何快捷键，有些内置键也没有文档。不过，办法总比问题多。
+更麻烦的是，不同 harness 的快捷键支持参差不齐：Codex 虽然提供了大量可以自定义键位组合的功能，但因为内置了 Chromium 浏览器，抢走一部分键位组合，（举 Dictate 的例子）Grok Bot 则是不支持自定义任何快捷键，且部分内置键位没有文档。但办法总比问题多，几个小时内我的 Mac 版无线 vibe 两套方案就成型了，第一套基于三键键盘 + iPhone，试用感觉不太满意，于是迅速做出了第二套：基于游戏机 Nintendo Switch 1 的 Joy-Con 控制器，满足了 80% 的需求，物理键位手感一流，支持长按、短按和 macro，并且还留着空余键位，真是爽歪歪，从此工作和游戏的边界进一步模糊了，这大概是一个 gamer+maker 的终极理想之一吧。
 
 就拿 Dictate 来说：Grok Bot 官方的 Dictate 是 Command+D，在应用里改不了。Codex 的 Dictate 是 Command+Shift+D。我用 Karabiner-Elements 加了一条规则，只有 Grok Bot 在前台时，才把 Command+Shift+D 改成 Command+D。Codex 的上一条、下一条会话，改成了 Option+Up 和 Option+Down，与 Grok Bot 原生的会话键一致。
-
-几个小时之内，两套 Mac 上的无线 “vibe” 方案成形了。第一套是三键键盘加 iPhone。我试了试，并不太满意，于是很快做了第二套：初代 Nintendo Switch 的 Joy-Con。这一套大约覆盖 80% 的需求，手感非常好，支持长按、短按和宏，还有空余键位。工作和玩又模糊了一点。这大概是玩家 + maker 的终极理想之一。
 
 手机那一半，用的是官方免费的 Touch Portal，两页，4×2。Touch Portal Pro 和 Stream Deck 考虑过，没有买。
 
@@ -52,8 +44,8 @@ description: 搬到深圳第三天，工作模式又跳了一档，90% 以上已
 </figure>
 
 <figure>
-<img src="assets/images/hands-off-the-keyboard/two-paths.zh.svg" alt="几个小时里的两条路：痛点是双手离开键盘和触控板、以任意姿势工作；第一套三键键盘加 iPhone，试过并不太满意；第二套是初代 Switch 的 Joy-Con，大约 80%，手感、长按短按和宏，还有空余键位">
-<figcaption>先是三键键盘加 iPhone，不太满意，于是很快是 Joy-Con。第三套不在这张图里。</figcaption>
+<img src="assets/images/hands-off-the-keyboard/two-paths.zh.svg" alt="几个小时里的两条路：痛点是双手脱离键盘和触摸板、以任何（物理）姿势工作；第一套三键键盘加 iPhone，试用感觉不太满意；第二套是 Nintendo Switch 1 的 Joy-Con，满足了 80% 的需求，物理键位手感一流，长按短按和 macro，还留着空余键位">
+<figcaption>第一套基于三键键盘 + iPhone，试用感觉不太满意，于是迅速做出了第二套：Joy-Con。第三套不在这张图里。</figcaption>
 </figure>
 
 Joy-Con 要按 Switch 上的握法双手握，不要横过来。映射只用 Mac App Store 上的官方 InputConfig 1.11（id 6777759147）。预设名叫 Joy-Con Macropad，20 条绑定。Command+Tab 只留在 Free3 上，Joy-Con 没有这组键。
@@ -74,14 +66,14 @@ Joy-Con 要按 Switch 上的握法双手握，不要横过来。映射只用 Mac
 
 这有点像在做 AI 时代的 Vim。但它只是中间方案：最后应该不再需要实体按键，也不需要外部控制器，而是走向多模态——不只是语音，也可能包含动作，以及一些视觉方案——甚至脑机接口。
 
-特别让我满意的是：这两套方案的方向，都不是 AI 指出来的。两个都是我自己很快想到的，而且是同时想到的。iPhone 这边，是苹果的生态，加上我早先用 iPhone 当空调遥控的经验。Switch 这边，是我读过的改装帖，加上用 Switch、Xbox 手柄控制 Steam 的经验。这些想法来自我自己过去的经验和知识。AI 帮我快速迭代。几个小时里，我就有了两套真正能用的方案。
+非常有成就感的是，两套方案的方向不是 AI 指出来的，而是我自己很快就同时想到的。iPhone 那边是因为想到苹果全家桶再加上我以前玩过 iPhone 上的空调遥控 app，Switch 则是以前看过的魔改帖子再加上我用 Switch / Xbox 控制器控制过 Steam 的经验。这些点子都来自我过去的体验和认知，再通过 AI 的帮助快速迭代，几个小时的时间，我就有了两套能实际用起来的解决方案。
 
 配置是和 Grok Bot 一起改出来的。这篇短文也是在 Grok Bot 和 Infra Bot 的协助下起草的。方向不是它们指出来的。
 
-设计、配置流程和坑已经开源。欢迎试用，也欢迎提 PR：[mac-control-pad](https://github.com/simoncos/mac-control-pad)。署名 Simon（GitHub：[simoncos](https://github.com/simoncos)），以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。
+目前方案的设计、配置流程及踩过的坑，我已经开源出来，欢迎大家试用、提 PR：[mac-control-pad](https://github.com/simoncos/mac-control-pad)。署名 Simon（GitHub：[simoncos](https://github.com/simoncos)），以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。
 
 同一套两页 Touch Portal 后来也可以单独用在 iPhone 上，不依赖 Free3，所以仓库里现在记着三套；这篇写的是头几个小时里成形的前两套。
 
-我要强烈感谢那些让这件事成为可能的免费或开源工具。没有它们，AI 或许仍然可以烧掉更多 token，把东西做出来，但不会这么快。Karabiner-Elements 是开源的，源码在 [pqrs-org/Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements)。Touch Portal 我用的是官方免费档，它是商业软件的免费版本，不是开源。InputConfig 是 Mac App Store 上的应用，应用本身免费，源码在 [ryleighnewman/InputConfig](https://github.com/ryleighnewman/InputConfig)，以 MIT 许可公开。也要感谢像是 Switch 这些硬件的设计者和制造者。
+要大力感谢这些免费或开源的强大工具，没有这些，现在的 AI 或许也可以多烧 token 做出来，不会有这么快。Karabiner-Elements 是开源的，源码在 [pqrs-org/Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements)。Touch Portal 我用的是官方免费档，它是商业软件的免费版本，不是开源。InputConfig 是 Mac App Store 上的应用，应用本身免费，源码在 [ryleighnewman/InputConfig](https://github.com/ryleighnewman/InputConfig)，以 MIT 许可公开。也要感谢像是 Switch 这些硬件的设计者和制造者。
 
-这也许不是动手意义上最重要的事，但在世界观上非常重要：一个轮子，无论是 AI 做出来的，还是本来就存在的，都不是从虚空里来的。它背后的荣光，属于人类文明从古至今积累下来的工作。遥远的未来里，无论碳基还是硅基，都是这个文明低熵的延续。
+实操不重要但三观上很重要的是，AI 自己造的轮子也好，已有的轮子也好，都不是来自虚空，背后的荣光属于整个人类文明由古至今的所有积累。遥远的未来里，无论碳基还是硅基，都是这个文明低熵的延续。

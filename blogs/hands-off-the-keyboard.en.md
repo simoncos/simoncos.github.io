@@ -2,39 +2,31 @@
 tags: hack, ai, life
 date: 2026-11-29
 updated: 2026-11-29
-description: On the third day after moving to Shenzhen, the way I work jumped again, and more than 90% of it was already voice input. The remaining pain was getting both hands off the keyboard and trackpad. Within a few hours two wireless setups took shape, and the directions were my own.
+description: On the third day after moving to Shenzhen, my working mode made another great leap, unlocking 90%+ voice input. The remaining pain became how to get both hands off the keyboard and the trackpad; within a few hours two setups took shape, and the directions were my own.
 translation: Grok 4.7
 ---
 
 # Both Hands Off the Keyboard
 
-On the third day after moving to Shenzhen, the way I work jumped again: across different harnesses and different agents, more than 90% was already voice input.
+On the third day after moving to Shenzhen, my working mode made another great leap, unlocking 90%+ voice input as a way of interacting with my different harnesses/agents. The remaining pain became how to get both hands off the keyboard and the trackpad, and actually work in any (physical) posture. Indoors, the MacBook's sound pickup is already quite good, so the key is how to remotely interact with the harness GUIs through hotkeys.
 
-The remaining pain became this: how to get both hands off the keyboard and the trackpad, and actually work in any physical posture.
-
-Indoors, the MacBook's microphone is already quite good. The key is remotely triggering hotkeys, so I can interact with the harness GUIs.
-
-I remembered a few-key "vibe keyboard" I had seen on Xiaohongshu. At first I thought it was a bit of a joke. Then I realized it made sense.
-
-So I bought a cheap three-key customizable shortcut keyboard on Taobao, and figured it out with Grok Bot. The three keys are Command+Tab, Dictate, and Enter. The hardware is the HanLinYue Free3 (翰林阅). I left those three keys unchanged.
+I suddenly remembered a few-key vibe keyboard I had seen earlier on Xiaohongshu. Wow — I originally thought it was a bit of a joke, but now I find it makes sense. So I bought a few-dozen-kuai three-key customizable shortcut keyboard on Taobao, ground through it with Grok Bot, and got it working. The three keys are Command+Tab, Dictate, and Enter. The hardware is the HanLinYue Free3 (翰林阅). I left those three keys unchanged.
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/free3-handheld.jpg" alt="The HanLinYue Free3 from Taobao: an orange three-key keyboard held in one hand, with the room and a Grok Bot conversation on the TV behind it">
 <figcaption>The HanLinYue Free3 from Taobao. Three keys. The room is behind it, and the TV is showing a conversation with Grok Bot.</figcaption>
 </figure>
 
-While doing this I found that three keys were far from enough. Even limited to voice input for two harnesses, everyday interaction still needed many actions: switching harnesses and other apps, switching conversations, starting and stopping recording, Tab, Delete, and Enter to send. About ten common operations in total.
+While doing this I discovered that the keys were far from enough. Even for voice input, limited to controlling two harnesses, everyday use still had this many kinds of interaction: harnesses and other apps need switching, conversations need switching, you need to start and stop recording, you need tab and delete, you need Enter to send. I added it up — about 10 common operations.
 
 <figure>
-<img src="assets/images/hands-off-the-keyboard/three-keys.en.svg" alt="Three keys were far from enough: Command+Tab, Dictate and Enter on the Free3, set against switching harnesses, switching other apps, switching conversations, starting and stopping recording, Tab, Delete, and Enter to send, about ten common operations">
+<img src="assets/images/hands-off-the-keyboard/three-keys.en.svg" alt="The keys were far from enough: Command+Tab, Dictate and Enter on the Free3, set against switching harnesses, switching other apps, switching conversations, starting and stopping recording, tab, delete, and Enter to send, about 10 common operations">
 <figcaption>Three keys, and the everyday actions. On the Free3 the key is called Dictate. I do not write it as some more specific chord.</figcaption>
 </figure>
 
-Worse, shortcut support is uneven across harnesses. Codex offers a lot of customizable keybindings, but because it embeds a Chromium browser it steals some combinations. Dictate is the example. Grok Bot does not support customizing any shortcuts, and some of its built-in keys are undocumented. Still, there are always more solutions than problems.
+Worse, shortcut support across different harnesses is uneven: although Codex offers a large amount of customizable keybinding functionality, because it embeds a Chromium browser it steals some key combinations (take Dictate as the example), while Grok Bot does not support customizing any shortcuts, and some of its built-in keys have no documentation. Still, there are always more ways than problems. Within a few hours, my two Mac wireless vibe setups had taken shape. The first was based on the three-key keyboard + iPhone; I tried it and wasn't really satisfied, so I quickly made the second: based on a Nintendo Switch 1 Joy-Con game controller, it meets 80% of the need, the physical keys feel first-class, it supports long press, short press and macros, and still has unused keys left. It felt amazing. From then on the boundary between work and play blurred further. This is probably one of the ultimate ideals of a gamer+maker.
 
 Take Dictate, for example: Grok Bot's official Dictate is Command+D, and it cannot be changed in the app. Codex's Dictate is Command+Shift+D. I added a Karabiner-Elements rule that remaps Command+Shift+D to Command+D only when Grok Bot is frontmost. Codex's previous and next session were remapped to Option+Up and Option+Down, to match Grok Bot's native session keys.
-
-Within a few hours, two wireless "vibe" setups on the Mac took shape. The first was the three-key keyboard plus an iPhone. I tried it and was not really satisfied, so I quickly made the second: Joy-Con controllers from a Nintendo Switch 1. That one covers about 80% of the need, has excellent physical feel, supports long press, short press and macros, and still has unused keys. Work and play blurred a bit further. It is probably one of the ultimate ideals of a gamer + maker.
 
 The iPhone half is the official free Touch Portal: two pages, 4×2. I considered Touch Portal Pro and Stream Deck, and did not buy them.
 
@@ -53,8 +45,8 @@ The next picture is the Main page as it stands in the repo, seen in the desktop 
 </figure>
 
 <figure>
-<img src="assets/images/hands-off-the-keyboard/two-paths.en.svg" alt="Two paths within a few hours: the pain was both hands off the keyboard and trackpad, working in any posture; first the three-key keyboard plus iPhone, which I tried and was not really satisfied with; then Joy-Cons from a Nintendo Switch 1, about 80 percent, feel, long and short press and macros, and unused keys left">
-<figcaption>First the three-key keyboard plus an iPhone. I was not really satisfied, so the Joy-Con came quickly. The third setup is not in this figure.</figcaption>
+<img src="assets/images/hands-off-the-keyboard/two-paths.en.svg" alt="Two paths within a few hours: the pain was both hands off the keyboard and the trackpad, working in any (physical) posture; first the three-key keyboard plus iPhone, which I tried and wasn't really satisfied with; then a Nintendo Switch 1 Joy-Con, meeting 80% of the need, first-class physical feel, long and short press and macros, and unused keys left">
+<figcaption>The first was based on the three-key keyboard + iPhone; I tried it and wasn't really satisfied, so I quickly made the second: the Joy-Con. The third setup is not in this figure.</figcaption>
 </figure>
 
 The Joy-Con pair should be held in the Switch grip, both hands, not sideways. The mapper is official InputConfig 1.11 from the Mac App Store only (id 6777759147). The preset is named Joy-Con Macropad, with 20 bindings. Command+Tab stays only on the Free3. The Joy-Con does not have that chord.
@@ -75,14 +67,14 @@ What we have not solved well yet is this input-focus problem. There is another l
 
 This is a bit like making Vim for the AI era. But it is only an intermediate solution: in the end there should be no need for physical keys, and no need for an external controller, but a move toward the multimodal — not only voice, but possibly also actions (gestures and movement), and some visual approaches — even a brain-computer interface.
 
-What felt especially satisfying: the direction of both setups was not pointed out by AI. I thought of both quickly, myself, and at the same time. The iPhone one came from Apple's ecosystem, plus earlier experience with iPhone air-conditioner remote apps. The Switch one came from mod posts I had read, plus experience controlling Steam with Switch and Xbox controllers. The ideas came from my own past experience and knowledge. AI helped me iterate quickly. In a few hours I had two solutions I could actually use.
+What feels especially fulfilling is that the direction of both setups was not pointed out by AI, but something I thought of quickly myself, and at the same time. The iPhone side was because I thought of the Apple ecosystem, plus iPhone air-conditioner remote apps I had played with before. The Switch side was mod posts I had read before, plus experience controlling Steam with Switch/Xbox controllers. These ideas all came from my past experience and understanding, then through AI's help I iterated quickly, and in a few hours I had two solutions I could actually use.
 
 I worked out the configuration with Grok Bot. This essay was also drafted with help from Grok Bot and Infra Bot. They did not point out the directions.
 
-The design, the configuration flow, and the pitfalls are already open-sourced. You are welcome to try them, and welcome to open PRs: [mac-control-pad](https://github.com/simoncos/mac-control-pad). Credit Simon (GitHub: [simoncos](https://github.com/simoncos)). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The design, configuration flow, and pitfalls of the current setups, I have already open-sourced. You are welcome to try them and open PRs: [mac-control-pad](https://github.com/simoncos/mac-control-pad). Credit Simon (GitHub: [simoncos](https://github.com/simoncos)). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The same two-page Touch Portal layout can also be used on an iPhone alone, without the Free3, so the repo now documents three setups. This essay is about the first two, the ones that took shape within those few hours.
 
-I want to strongly thank the free or open-source tools that made this possible. Without them, AI might still have been able to burn more tokens and get something working, but it would not have been this fast. Karabiner-Elements is open source. The source is at [pqrs-org/Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements). The Touch Portal I used is the official free tier, a free version of a commercial app, not open source. InputConfig is a Mac App Store app. The app itself is free, and the source is public at [ryleighnewman/InputConfig](https://github.com/ryleighnewman/InputConfig) under the MIT license. I also want to thank the designers and manufacturers of hardware like the Switch.
+I want to strongly thank these free or open-source powerful tools. Without them, today's AI might still have been able to burn more tokens and get something made, but it would not have been this fast. Karabiner-Elements is open source. The source is at [pqrs-org/Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements). The Touch Portal I used is the official free tier, a free version of a commercial app, not open source. InputConfig is a Mac App Store app. The app itself is free, and the source is public at [ryleighnewman/InputConfig](https://github.com/ryleighnewman/InputConfig) under the MIT license. I also want to thank the designers and manufacturers of hardware like the Switch.
 
-This may not be the most important thing in the hands-on sense, but it is very important in worldview: whether a wheel was made by AI or already existed, it does not come from the void. The glory behind it belongs to the accumulated work of human civilization, from ancient times to now. In the distant future, whether carbon-based or silicon-based, all of that is this civilization's continuation of low entropy.
+This is not what matters in the hands-on sense, but it is very important in worldview: whether a wheel was made by AI itself or already existed, none of it comes from the void. The glory behind it belongs to all the accumulation of human civilization from ancient times to now. In the distant future, whether carbon-based or silicon-based, all of that is this civilization's continuation of low entropy.
