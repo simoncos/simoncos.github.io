@@ -70,7 +70,7 @@ Joy-Con 按在 Switch 上的方式双手握，不要横过来。映射只用 Mac
 
 光标向左、向右，现在只在 Joy-Con 上。L 和 R 仍是上一条、下一条会话（Option+Up / Option+Down）。ZL 是左方向键，光标向左；ZR 是右方向键，光标向右。按住会重复，和 B 上的 Delete 是同一个意思。iPhone 上的两套都没有这两颗键。官方免费的 Touch Portal 已经是竖屏两页 4×2。多出来的那一页，就是免费档允许的额外一页。再加第三页，或者把格子做大，都要 Touch Portal Pro。这两颗键我暂时不加到 iPhone 上。加上去就要为 Touch Portal Pro 付费，那也是一条走得通的路。Pro 没有买，Stream Deck 也没有买。
 
-我们目前没有解决好的就是这个输入焦点问题。没有既安全又自动的失焦。聊天记录的滚动（Page Up / Page Down）在输入框没有焦点时更好用。要失焦，现在是先退出全屏，再点标题栏中间，避开红绿灯。Escape 不安全：它会关掉 Grok Bot 的菜单，也可能在 Codex 里拒绝一条审批。Shift+Esc 在 ChatGPT 是 Focus Input，在 Codex 是 Clear all unread indicators。Command+I 只是 Grok Bot 的 Focus prompt，三套方案都没有这个键。Codex 的 focusMainChat（Alt+L）不能可靠地聚焦输入框。听写不需要先聚焦输入框。
+我们目前没有解决好的就是这个输入焦点问题。还有一个局限性跟这个输入焦点有关：其实是整个窗口界面的焦点问题。如果窗口没有 focus，上滑下滑（scroll up / scroll down）其实是不行的。窗口有了焦点，聊天记录的滚动（Page Up / Page Down）在输入框没有焦点时更好用。没有既安全又自动的失焦。要失焦，现在是先退出全屏，再点标题栏中间，避开红绿灯。Escape 不安全：它会关掉 Grok Bot 的菜单，也可能在 Codex 里拒绝一条审批。Shift+Esc 在 ChatGPT 是 Focus Input，在 Codex 是 Clear all unread indicators。Command+I 只是 Grok Bot 的 Focus prompt，三套方案都没有这个键。Codex 的 focusMainChat（Alt+L）不能可靠地聚焦输入框。听写不需要先聚焦输入框。
 
 这有点像在做 AI 时代的 Vim。但它只是中间方案：最后应该不再需要实体按键，也不需要外部控制器，而是走向多模态——不只是语音，也可能包含动作，以及一些视觉方案——甚至脑机接口。
 
