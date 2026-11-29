@@ -18,11 +18,6 @@ description: 搬到深圳第三天，我的工作模式发生了又一次大跃�
 
 一开始想得过于简单，做的过程中才发现，键位远远不足。原来就算是语音输入、只限控制两种 harness，日常也有这么多种交互动作：切换窗口和对话、开始和停止录音、tab 和删除、回车发送...合计了一下差不多 10 个常用操作。
 
-<figure>
-<img src="assets/images/hands-off-the-keyboard/three-keys.zh.svg" alt="键位远远不足：Free3 上的 Command+Tab、Dictate 和 Enter，对上切换 harness、切换其他应用、切换对话、开始和停止录音、tab、删除、回车发送，差不多 10 个常用操作">
-<figcaption>三颗键，和日常那些动作。</figcaption>
-</figure>
-
 更麻烦的是，不同 harness 桌面 app 的快捷键支持参差不齐：Codex 虽然提供了大量可以自定义热键的功能，但因为内置了 Chromium 浏览器，抢走一部分键位组合。Grok Bot 则是不支持自定义任何快捷键，且部分内置键位没有文档。
 
 拿 Dictate 来说：Grok Bot 官方的 Dictate 是 Command+D，在应用里改不了。Codex 的 Dictate 是 Command+Shift+D。我用 Karabiner-Elements 加了一条规则，只有 Grok Bot 在前台时，才把 Command+Shift+D 改成 Command+D。Codex 的上一条、下一条会话，改成了 Option+Up 和 Option+Down，与 Grok Bot 原生的会话键一致。
@@ -32,11 +27,6 @@ description: 搬到深圳第三天，我的工作模式发生了又一次大跃�
 <figure>
 <img src="assets/images/hands-off-the-keyboard/touch-portal-desktop-main.jpg" alt="现在的 Touch Portal Main：桌面端 v4.7 build 2 的 (main) 页，八个按钮是 Mission Control、App Windows、Space Left、Space Right、Scroll Up、Scroll Down、Tab 和 Edit，右侧是免费档的 4×2 和 Pro Upgrade 提示">
 <figcaption>Touch Portal 桌面端</figcaption>
-</figure>
-
-<figure>
-<img src="assets/images/hands-off-the-keyboard/two-paths.zh.svg" alt="几个小时里的两条路：痛点是双手脱离键盘和触摸板、以任何（物理）姿势工作；第一套三键键盘加 iPhone，试用感觉不太满意；第二套是 Nintendo Switch 1 的 Joy-Con，满足了 80% 的需求，物理键位手感一流，长按短按和 macro，还留着空余键位">
-<figcaption>第一套基于三键键盘 + iPhone</figcaption>
 </figure>
 
 <figure>

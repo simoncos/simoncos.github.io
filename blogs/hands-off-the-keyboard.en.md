@@ -19,10 +19,6 @@ I remembered a two-or-three-key vibe keyboard I had seen earlier on Xiaohongshu.
 
 I started out thinking too simply. While doing this I discovered that the keys were far from enough. Even for voice input, limited to controlling two harnesses, everyday use still had this many kinds of interaction: switching windows and conversations, starting and stopping recording, tab and delete, Enter to send... I added it up — about 10 common operations.
 
-<figure>
-<img src="assets/images/hands-off-the-keyboard/three-keys.en.svg" alt="The keys were far from enough: Command+Tab, Dictate and Enter on the Free3, set against switching windows and conversations, starting and stopping recording, tab, delete, and Enter to send, about 10 common operations">
-<figcaption>Three keys, and the everyday actions.</figcaption>
-</figure>
 
 Worse, shortcut support across different harness desktop apps is uneven: although Codex offers a large amount of customizable hotkey functionality, because it embeds a Chromium browser it steals some key combinations. Grok Bot, on the other hand, does not support customizing any shortcuts, and some of its built-in keys have no documentation.
 
@@ -35,10 +31,6 @@ Still, there are always more ways than problems. Within a few hours, my two Mac 
 <figcaption>Touch Portal desktop</figcaption>
 </figure>
 
-<figure>
-<img src="assets/images/hands-off-the-keyboard/two-paths.en.svg" alt="Two paths within a few hours: the pain was both hands off the keyboard and the trackpad, working in any (physical) posture; first the three-key keyboard plus iPhone, which I tried and wasn't really satisfied with; then a Nintendo Switch 1 Joy-Con, meeting 80% of the need, first-class physical feel, long and short press and macros, and unused keys left">
-<figcaption>The first was based on the three-key keyboard + iPhone</figcaption>
-</figure>
 
 <figure>
 <img src="assets/images/hands-off-the-keyboard/inputconfig-joy-con-macropad.jpg" alt="InputConfig's layout view of the current Joy-Con Macropad: 20 bindings, ZL cursor left and ZR cursor right with key repeat, L and R still switching sessions. The interface is third-party software, and some labels are clipped">
