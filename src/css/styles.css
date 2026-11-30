@@ -4347,48 +4347,6 @@ h2.k {
     scroll-margin-block-start: calc(var(--hdr-h) + 8px);
 }
 
-.article-image-frame {
-    position: relative;
-    display: block;
-    width: fit-content;
-    max-width: 100%;
-    margin-inline: auto;
-}
-
-.article-image-zoom-badge {
-    position: absolute;
-    inset: auto 8px 8px auto;
-    width: 28px;
-    height: 28px;
-    border: 1px solid currentColor;
-    border-radius: 50%;
-    background: var(--bg);
-    color: var(--ink);
-    pointer-events: none;
-}
-
-.article-image-zoom-badge::before,
-.article-image-zoom-badge::after {
-    content: '';
-    position: absolute;
-}
-
-.article-image-zoom-badge::before {
-    inset: 6px auto auto 6px;
-    width: 11px;
-    height: 11px;
-    border: 1.5px solid currentColor;
-    border-radius: 50%;
-}
-
-.article-image-zoom-badge::after {
-    inset: 16px auto auto 16px;
-    width: 5px;
-    border-top: 1.5px solid currentColor;
-    transform: rotate(45deg);
-    transform-origin: left;
-}
-
 :root:has(.article-lightbox[open]),
 body:has(> .article-lightbox[open]) {
     overflow: hidden;

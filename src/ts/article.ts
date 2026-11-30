@@ -591,15 +591,6 @@
     });
 
     images.forEach((from) => {
-        if (from.parentElement?.tagName === 'FIGURE') {
-            const frame = document.createElement('span');
-            frame.className = 'article-image-frame';
-            const badge = document.createElement('span');
-            badge.className = 'article-image-zoom-badge';
-            badge.setAttribute('aria-hidden', 'true');
-            from.before(frame);
-            frame.append(from, badge);
-        }
         from.classList.add('article-image-trigger');
         from.tabIndex = 0;
         from.setAttribute('role', 'button');
