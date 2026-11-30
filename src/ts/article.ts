@@ -341,11 +341,11 @@
     const chinese = (root.dataset.pageLang || root.lang).startsWith('zh');
     const labels = chinese ? {
         viewer: '图片查看器', enlarge: '放大图片', viewport: '图片查看区域',
-        actual: '原始尺寸', fit: '适合屏幕', close: '关闭',
+        zoom: '放大', actual: '原始尺寸', fit: '适屏', close: '关闭',
         loading: '正在加载图片…', error: '无法加载图片。',
     } : {
         viewer: 'Image viewer', enlarge: 'Enlarge image', viewport: 'Image viewport',
-        actual: 'Actual size', fit: 'Fit to screen', close: 'Close',
+        zoom: 'Zoom in', actual: 'Actual size', fit: 'Fit', close: 'Close',
         loading: 'Loading image…', error: 'Image could not be loaded.',
     };
 
@@ -354,43 +354,101 @@
     dialog.setAttribute('aria-label', labels.viewer);
     const toolbar = document.createElement('div');
     toolbar.className = 'article-lightbox-toolbar';
-    const zoom = document.createElement('button');
-    zoom.className = 'pill';
-    zoom.type = 'button';
-    const close = document.createElement('button');
-    close.className = 'pill';
-    close.type = 'button';
-    close.textContent = labels.close;
+    function makeButton(text: string, className: string) {
+        const button = document.createElement('button');
+        button.className = `pill ${className}`;
+        button.type = 'button';
+        button.textContent = text;
+        return button;
+    }
+    const zoom = makeButton('+', 'article-lightbox-zoom');
+    zoom.setAttribute('aria-label', labels.zoom);
+    const fit = makeButton(labels.fit, 'article-lightbox-fit');
+    const actual = makeButton(labels.actual, 'article-lightbox-actual');
+    const close = makeButton(labels.close, 'article-lightbox-close');
     close.autofocus = true;
-    toolbar.append(zoom, close);
+    const buttons = [zoom, fit, actual, close];
+    toolbar.append(...buttons);
 
     const stage = document.createElement('div');
     stage.className = 'article-lightbox-stage';
     stage.setAttribute('role', 'region');
     stage.setAttribute('aria-label', labels.viewport);
     const image = document.createElement('img');
+    image.draggable = false;
     const status = document.createElement('p');
     status.setAttribute('role', 'status');
     stage.append(image, status);
     dialog.append(toolbar, stage);
     document.body.append(dialog);
 
+    type Point = { x: number; y: number };
+    const center = { x: 0, y: 0 };
+    const pointers = new Map<number, Point>();
+    let tapStart: Point | null = null;
+    let lastTap: { point: Point; time: number } | null = null;
     let trigger: HTMLImageElement | null = null;
     let actualWidth = 0;
+    let fitWidth = 0;
+    let fitHeight = 0;
+    let viewportWidth = 0;
+    let viewportHeight = 0;
+    let scale = 1;
+    let maxScale = 1;
+    let offset = center;
 
-    function setActualSize(actual: boolean) {
-        stage.classList.toggle('is-actual-size', actual);
-        image.style.width = actual ? `${actualWidth}px` : '';
-        zoom.textContent = actual ? labels.fit : labels.actual;
-        stage.tabIndex = actual ? 0 : -1;
-        stage.scrollTo(0, 0);
+    function clamp(value: number, min: number, max: number) {
+        return Math.min(max, Math.max(min, value));
     }
 
-    function updateZoom() {
+    function draw() {
+        const limitX = Math.max(0, (fitWidth * scale - viewportWidth) / 2);
+        const limitY = Math.max(0, (fitHeight * scale - viewportHeight) / 2);
+        offset = { x: clamp(offset.x, -limitX, limitX), y: clamp(offset.y, -limitY, limitY) };
+        image.style.transform = `translate(${offset.x}px, ${offset.y}px) scale(${scale})`;
+    }
+
+    function updateControls() {
+        const zoomed = scale > 1;
+        const atLimit = !fitWidth || scale >= maxScale - 0.001;
+        // Keep the control focused when a keyboard user reaches either limit.
+        zoom.setAttribute('aria-disabled', String(atLimit));
+        actual.setAttribute('aria-disabled', String(atLimit));
+        fit.setAttribute('aria-disabled', String(!zoomed));
+        stage.tabIndex = zoomed ? 0 : -1;
+        stage.classList.toggle('is-zoomed', zoomed);
+    }
+
+    function zoomAt(nextScale: number, from = center, to = from) {
+        if (!fitWidth) return;
+        const next = clamp(nextScale, 1, maxScale);
+        const ratio = next / scale;
+        offset = { x: to.x - (from.x - offset.x) * ratio, y: to.y - (from.y - offset.y) * ratio };
+        scale = next;
+        draw();
+        updateControls();
+    }
+
+    function measure() {
         if (!dialog.open || image.hidden) return;
-        const height = actualWidth * image.naturalHeight / image.naturalWidth;
-        zoom.disabled = stage.tabIndex < 0 && actualWidth <= stage.clientWidth && height <= stage.clientHeight;
-        if (zoom.disabled && document.activeElement === zoom) close.focus();
+        const aspect = image.naturalWidth / image.naturalHeight;
+        viewportWidth = stage.clientWidth;
+        viewportHeight = stage.clientHeight;
+        const nextWidth = Math.min(actualWidth, viewportWidth, viewportHeight * aspect);
+        if (!nextWidth) return;
+        const oldWidth = fitWidth * scale;
+        const atActualSize = maxScale > 1 && scale === maxScale;
+        fitWidth = nextWidth;
+        fitHeight = fitWidth / aspect;
+        maxScale = actualWidth / fitWidth;
+        scale = atActualSize ? maxScale : Math.min(scale, maxScale);
+        const ratio = oldWidth ? fitWidth * scale / oldWidth : 1;
+        offset = { x: offset.x * ratio, y: offset.y * ratio };
+        image.style.width = `${fitWidth}px`;
+        image.style.marginLeft = `${-fitWidth / 2}px`;
+        image.style.marginTop = `${-fitHeight / 2}px`;
+        draw();
+        updateControls();
     }
 
     function open(from: HTMLImageElement) {
@@ -398,8 +456,10 @@
         const source = from.getAttribute('src')?.trim() ? from.src : from.currentSrc;
         if (!source) return;
         trigger = from;
-        setActualSize(false);
-        zoom.disabled = true;
+        scale = maxScale = 1;
+        fitWidth = 0;
+        offset = center;
+        updateControls();
         image.hidden = true;
         image.alt = from.alt;
         status.textContent = labels.loading;
@@ -416,25 +476,106 @@
         actualWidth = vector ? Math.max(image.naturalWidth, declaredWidth) : image.naturalWidth;
         image.hidden = false;
         status.hidden = true;
-        updateZoom();
+        measure();
     });
     image.addEventListener('error', () => { status.textContent = labels.error; });
-    window.addEventListener('resize', updateZoom);
-    zoom.addEventListener('click', () => {
-        setActualSize(stage.tabIndex !== 0);
-        updateZoom();
-    });
+    new ResizeObserver(measure).observe(stage);
+    zoom.addEventListener('click', () => zoomAt(scale === 1 ? 2 : scale * 1.5));
+    fit.addEventListener('click', () => zoomAt(1));
+    actual.addEventListener('click', () => zoomAt(maxScale));
     close.addEventListener('click', () => dialog.close());
+
+    function pointAt(event: PointerEvent): Point {
+        const rect = stage.getBoundingClientRect();
+        return { x: event.clientX - rect.left - rect.width / 2, y: event.clientY - rect.top - rect.height / 2 };
+    }
+    const distance = (a: Point, b: Point) => Math.hypot(a.x - b.x, a.y - b.y);
+    const midpoint = (a: Point, b: Point) => ({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 });
+
+    function pan(x: number, y: number) {
+        offset = { x: offset.x + x, y: offset.y + y };
+        draw();
+    }
+
+    stage.addEventListener('pointerdown', (event) => {
+        if (event.button !== 0 || !fitWidth || pointers.size >= 2) return;
+        if (event.target !== image && !pointers.size) return;
+        const point = pointAt(event);
+        tapStart = pointers.size ? null : point;
+        if (pointers.size) lastTap = null;
+        pointers.set(event.pointerId, point);
+        stage.setPointerCapture(event.pointerId);
+    });
+    stage.addEventListener('pointermove', (event) => {
+        const previous = pointers.get(event.pointerId);
+        if (!previous) return;
+        const point = pointAt(event);
+        const other = Array.from(pointers.values()).find((candidate) => candidate !== previous);
+        pointers.set(event.pointerId, point);
+        if (other) {
+            const before = distance(previous, other);
+            if (before > 0) zoomAt(scale * distance(point, other) / before, midpoint(previous, other), midpoint(point, other));
+        } else {
+            if (tapStart && distance(point, tapStart) > 8) {
+                tapStart = null;
+                lastTap = null;
+            }
+            if (scale > 1 && !tapStart) {
+                stage.classList.add('is-dragging');
+                pan(point.x - previous.x, point.y - previous.y);
+            }
+        }
+    });
+    function endPointer(event: PointerEvent) {
+        if (!pointers.delete(event.pointerId)) return;
+        const start = tapStart;
+        tapStart = null;
+        if (!pointers.size) stage.classList.remove('is-dragging');
+        if (event.type !== 'pointerup' || !start) return;
+        const point = pointAt(event);
+        if (distance(point, start) > 8) return;
+        if (lastTap && event.timeStamp - lastTap.time < 330 && distance(point, lastTap.point) < 32) {
+            lastTap = null;
+            zoomAt(scale === 1 ? 2 : 1, point);
+        } else {
+            lastTap = { point, time: event.timeStamp };
+        }
+    }
+    stage.addEventListener('pointerup', endPointer);
+    stage.addEventListener('pointercancel', endPointer);
+    stage.addEventListener('lostpointercapture', endPointer);
+
+    stage.addEventListener('wheel', (event) => {
+        if (scale <= 1 || event.ctrlKey || event.metaKey) return;
+        event.preventDefault();
+        const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? viewportHeight : 1;
+        const horizontal = event.shiftKey && !event.deltaX;
+        pan(-(horizontal ? event.deltaY : event.deltaX) * unit, horizontal ? 0 : -event.deltaY * unit);
+    }, { passive: false });
+    stage.addEventListener('keydown', (event) => {
+        const steps: Record<string, Point> = {
+            ArrowLeft: { x: 48, y: 0 }, ArrowRight: { x: -48, y: 0 },
+            ArrowUp: { x: 0, y: 48 }, ArrowDown: { x: 0, y: -48 },
+        };
+        const step = steps[event.key];
+        if (scale <= 1 || !step) return;
+        event.preventDefault();
+        pan(step.x, step.y);
+    });
 
     const isBackdrop = (target: EventTarget | null) => target === dialog || target === stage;
     let pressedBackdrop = false;
-    dialog.addEventListener('pointerdown', (event) => { pressedBackdrop = isBackdrop(event.target); });
+    dialog.addEventListener('pointerdown', (event) => { pressedBackdrop = !pointers.size && isBackdrop(event.target); });
     dialog.addEventListener('click', (event) => {
         if (pressedBackdrop && isBackdrop(event.target)) dialog.close();
         pressedBackdrop = false;
     });
     dialog.addEventListener('close', () => {
         if (dialog.open) return;
+        pointers.clear();
+        tapStart = lastTap = null;
+        pressedBackdrop = false;
+        stage.classList.remove('is-dragging');
         image.removeAttribute('src');
         trigger?.focus({ preventScroll: true });
         trigger = null;
@@ -442,7 +583,7 @@
 
     dialog.addEventListener('keydown', (event) => {
         if (event.key !== 'Tab') return;
-        const controls: HTMLElement[] = zoom.disabled ? [close] : stage.tabIndex === 0 ? [zoom, close, stage] : [zoom, close];
+        const controls: HTMLElement[] = stage.tabIndex === 0 ? [...buttons, stage] : buttons;
         const index = controls.indexOf(document.activeElement as HTMLElement);
         const next = event.shiftKey ? (index <= 0 ? controls.length - 1 : index - 1) : (index + 1) % controls.length;
         event.preventDefault();
@@ -450,6 +591,15 @@
     });
 
     images.forEach((from) => {
+        if (from.parentElement?.tagName === 'FIGURE') {
+            const frame = document.createElement('span');
+            frame.className = 'article-image-frame';
+            const badge = document.createElement('span');
+            badge.className = 'article-image-zoom-badge';
+            badge.setAttribute('aria-hidden', 'true');
+            from.before(frame);
+            frame.append(from, badge);
+        }
         from.classList.add('article-image-trigger');
         from.tabIndex = 0;
         from.setAttribute('role', 'button');

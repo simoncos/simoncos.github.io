@@ -491,6 +491,48 @@ h2.k {
     scroll-margin-block-start: calc(var(--hdr-h) + 8px);
 }
 
+.article-image-frame {
+    position: relative;
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+}
+
+.article-image-zoom-badge {
+    position: absolute;
+    inset: auto 8px 8px auto;
+    width: 28px;
+    height: 28px;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    background: var(--bg);
+    color: var(--ink);
+    pointer-events: none;
+}
+
+.article-image-zoom-badge::before,
+.article-image-zoom-badge::after {
+    content: '';
+    position: absolute;
+}
+
+.article-image-zoom-badge::before {
+    inset: 6px auto auto 6px;
+    width: 11px;
+    height: 11px;
+    border: 1.5px solid currentColor;
+    border-radius: 50%;
+}
+
+.article-image-zoom-badge::after {
+    inset: 16px auto auto 16px;
+    width: 5px;
+    border-top: 1.5px solid currentColor;
+    transform: rotate(45deg);
+    transform-origin: left;
+}
+
 :root:has(.article-lightbox[open]),
 body:has(> .article-lightbox[open]) {
     overflow: hidden;
@@ -501,10 +543,15 @@ body:has(> .article-lightbox[open]) {
     inset: 0;
     width: 100%;
     height: 100%;
+    height: 100dvh;
     max-width: none;
     max-height: none;
     margin: 0;
     padding: 16px clamp(16px, 3vw, 36px);
+    padding-top: max(12px, env(safe-area-inset-top));
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+    padding-left: max(clamp(8px, 2.5vw, 36px), env(safe-area-inset-left));
+    padding-right: max(clamp(8px, 2.5vw, 36px), env(safe-area-inset-right));
     overflow: hidden;
     color: var(--ink);
     background: var(--bg);
@@ -523,47 +570,68 @@ body:has(> .article-lightbox[open]) {
 
 .article-lightbox-toolbar {
     display: flex;
-    justify-content: flex-end;
-    gap: 8px;
+    align-items: center;
+    gap: 6px;
 }
 
 .article-lightbox-toolbar .pill {
+    justify-content: center;
+    min-width: 44px;
     min-height: 44px;
+    padding-inline: 12px;
 }
 
-.article-lightbox-toolbar .pill:disabled {
-    opacity: 0.5;
+.article-lightbox-toolbar .article-lightbox-zoom {
+    font-size: 22px;
+}
+
+.article-lightbox-toolbar .article-lightbox-actual {
+    background: transparent;
+}
+
+.article-lightbox-toolbar .article-lightbox-actual:hover {
+    background: var(--fill);
+}
+
+.article-lightbox-toolbar .article-lightbox-close {
+    margin-inline-start: auto;
+}
+
+.article-lightbox-toolbar .pill[aria-disabled="true"] {
+    color: var(--muted);
     cursor: default;
 }
 
 .article-lightbox-stage {
-    display: flex;
+    position: relative;
+    display: grid;
+    place-items: center;
     overflow: hidden;
-    overscroll-behavior: contain;
+    touch-action: none;
 }
 
 .article-lightbox-stage:focus-visible {
     outline-offset: -2px;
 }
 
-.article-lightbox-stage img,
-.article-lightbox-stage [role="status"] {
-    flex: none;
-    margin: auto;
-    max-height: 100%;
-}
-
 .article-lightbox-stage img {
-    border-radius: 12px;
-}
-
-.article-lightbox-stage.is-actual-size {
-    overflow: auto;
-}
-
-.article-lightbox-stage.is-actual-size img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
     max-width: none;
-    max-height: none;
+    height: auto;
+    border-radius: 12px;
+    cursor: zoom-in;
+    user-select: none;
+}
+
+.article-lightbox-stage.is-zoomed img {
+    border-radius: 0;
+    cursor: grab;
+}
+
+.article-lightbox-stage.is-dragging img {
+    cursor: grabbing;
 }
 
 .post-content dt {

@@ -24,10 +24,11 @@ function loadArticle({ lang = 'en', supportsDialog = true } = {}) {
             setAttribute: (name, value) => attributes.set(name, value),
             removeAttribute(name) { attributes.delete(name); delete this[name]; },
             focus() { document.activeElement = this; },
-            scrollTo() {},
+            setPointerCapture() {},
+            getBoundingClientRect() { return { left: 0, top: 0, width: this.clientWidth, height: this.clientHeight }; },
             addEventListener: (name, callback) => listeners.set(name, callback),
             dispatch(name, init = {}) {
-                const event = { target: this, preventDefault() { this.defaultPrevented = true; }, ...init };
+                const event = { type: name, target: this, preventDefault() { this.defaultPrevented = true; }, ...init };
                 listeners.get(name)?.(event);
                 return event;
             },
@@ -55,14 +56,17 @@ function loadArticle({ lang = 'en', supportsDialog = true } = {}) {
     });
     const window = { location: { hash: '' }, scrollY: 0, addEventListener() {}, clearTimeout() {},
         matchMedia: () => ({ matches: false }) };
-    vm.runInNewContext(code, { document, window });
+    class ResizeObserver {
+        observe() {}
+    }
+    vm.runInNewContext(code, { document, window, ResizeObserver });
     return { document, photo, linkedPhoto, dialog: document.body.children[0] };
 }
 
 test('article images open the full source on demand and restore focus on dismissal', () => {
     const { document, photo, linkedPhoto, dialog } = loadArticle();
     const [toolbar, stage] = dialog.children;
-    const [zoom, close] = toolbar.children;
+    const [zoom, fit, actual, close] = toolbar.children;
     const [image, status] = stage.children;
     assert.equal(photo.getAttribute('aria-haspopup'), 'dialog');
     assert.match(photo.getAttribute('aria-label'), /Enlarge image.*Joy-Con diagram/);
@@ -74,17 +78,19 @@ test('article images open the full source on demand and restore focus on dismiss
     assert.equal(close.autofocus, true);
     assert.equal(image.src, photo.src);
     assert.equal(image.alt, photo.alt);
-    assert.equal(zoom.disabled, true);
+    assert.equal(zoom.getAttribute('aria-disabled'), 'true');
 
-    Object.assign(stage, { clientWidth: 390, clientHeight: 690 });
+    Object.assign(stage, { clientWidth: 380, clientHeight: 690 });
     Object.assign(image, { naturalWidth: 300, naturalHeight: 239 });
     image.dispatch('load');
     assert.equal(status.hidden, true);
-    assert.equal(zoom.disabled, false);
+    assert.equal(zoom.getAttribute('aria-disabled'), 'false');
     zoom.dispatch('click');
-    assert.equal(stage.classes.has('is-actual-size'), true);
-    assert.equal(image.style.width, '1520px');
-    assert.equal(zoom.textContent, 'Fit to screen');
+    assert.equal(stage.classes.has('is-zoomed'), true);
+    assert.equal(image.style.transform, 'translate(0px, 0px) scale(2)');
+    actual.dispatch('click');
+    assert.equal(image.style.transform, 'translate(0px, 0px) scale(4)');
+    assert.equal(zoom.getAttribute('aria-disabled'), 'true');
     close.focus();
     dialog.dispatch('keydown', { key: 'Tab' });
     assert.equal(document.activeElement, stage);
@@ -92,6 +98,8 @@ test('article images open the full source on demand and restore focus on dismiss
     assert.equal(document.activeElement, zoom);
     dialog.dispatch('keydown', { key: 'Tab', shiftKey: true });
     assert.equal(document.activeElement, stage);
+    fit.dispatch('click');
+    assert.equal(image.style.transform, 'translate(0px, 0px) scale(1)');
 
     dialog.dispatch('pointerdown', { target: image });
     dialog.dispatch('click', { target: stage });
@@ -102,9 +110,43 @@ test('article images open the full source on demand and restore focus on dismiss
     assert.equal(document.activeElement, photo);
 
     photo.dispatch('click');
-    assert.equal(stage.classes.has('is-actual-size'), false);
+    assert.equal(stage.classes.has('is-zoomed'), false);
     close.dispatch('click');
     assert.equal(dialog.open, false);
+});
+
+test('pinch and double-tap zoom around the fingers, and dragging stays inside the image', () => {
+    const { photo, dialog } = loadArticle();
+    const [toolbar, stage] = dialog.children;
+    const [, fit] = toolbar.children;
+    const [image] = stage.children;
+    photo.dispatch('click');
+    Object.assign(stage, { clientWidth: 360, clientHeight: 600 });
+    Object.assign(image, { naturalWidth: 1000, naturalHeight: 1000 });
+    image.dispatch('load');
+    const point = (action, pointerId, x, y, timeStamp = 0) => stage.dispatch(`pointer${action}`, {
+        target: image, button: 0, pointerId, clientX: x, clientY: y, timeStamp,
+    });
+
+    point('down', 1, 240, 320);
+    point('up', 1, 240, 320, 50);
+    point('down', 1, 240, 320);
+    point('up', 1, 240, 320, 150);
+    assert.equal(image.style.transform, 'translate(-60px, -20px) scale(2)');
+
+    point('down', 1, 200, 300);
+    point('move', 1, 700, 800);
+    point('up', 1, 700, 800, 200);
+    assert.equal(image.style.transform, 'translate(180px, 60px) scale(2)');
+
+    fit.dispatch('click');
+    point('down', 1, 130, 300);
+    point('down', 2, 230, 300);
+    point('move', 1, 30, 300);
+    assert.equal(image.style.transform, 'translate(-50px, 0px) scale(2)');
+    point('up', 1, 30, 300, 300);
+    point('up', 2, 230, 300, 350);
+    assert.equal(image.style.transform, 'translate(-50px, 0px) scale(2)');
 });
 
 test('the Chinese viewer uses localized labels and unsupported dialogs leave images alone', () => {
