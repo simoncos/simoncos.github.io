@@ -24,6 +24,8 @@ description: 搬到深圳第三天，我的工作模式发生了又一次大跃�
 
 但办法总比问题多，几个小时内我的 Mac 版无线 vibe 两套方案就成型了，第一套基于三键键盘 + iPhone，试用感觉不太满意，于是迅速做出了第二套：基于游戏机 Nintendo Switch 1 的 Joy-Con 控制器，满足了 80% 的需求，绝大部分操作兼容两个harness app，且作为游戏手柄，物理键位手感一流，支持长按、短按和 macro，还留着空余键位，真是爽歪歪。从此工作和游戏的边界进一步模糊了，这大概是一个 gamer+maker 的终极理想之一吧。
 
+一开始主要对着 Grok Bot 和 Codex 来做；现在同一套手柄也已经能用于 WorkBuddy 和 ZCode。
+
 <figure>
 <img src="assets/images/hands-off-the-keyboard/touch-portal-desktop-main.jpg" alt="现在的 Touch Portal Main：桌面端 v4.7 build 2 的 (main) 页，八个按钮是 Mission Control、App Windows、Space Left、Space Right、Scroll Up、Scroll Down、Tab 和 Edit，右侧是免费档的 4×2 和 Pro Upgrade 提示">
 <figcaption>Touch Portal 桌面端</figcaption>
