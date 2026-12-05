@@ -1,7 +1,7 @@
 ---
 tags: hack, ai, life
 date: 2026-11-29
-updated: 2026-12-05
+updated: 2026-11-29
 description: On my third day after moving to Shenzhen, the way I work took another big leap. I could do over 90% of my input by voice. Getting both hands off the keyboard and trackpad was the next challenge, and within a few hours I'd put together two setups.
 translation: Grok 4.7
 ---
@@ -48,12 +48,6 @@ I built it mainly for Grok Bot and Codex; the same pad now also works with WorkB
 </figure>
 
 I'm still working out how to manage focus for the chat input and the window itself. Scroll Up and Scroll Down only work when the window has focus. Once it does, Page Up and Page Down work better for scrolling through the chat history with focus off the chat input. I haven't found a safe way to take focus away from the input automatically. More to explore there.
-
-**Update (2026-12-05)**: *The focus issue is now largely solved when the composer is focused. I changed the right stick from Page Up / Page Down keys to official InputConfig Mouse Wheel (the same kind of scroll events as a mouse or trackpad, not a literal two-finger gesture). I tried it and confirmed it scrolls in that scenario. After the first trial I asked for a slightly higher speed (now 6) and for the direction to be reversed because it felt more intuitive. Caveat: if the pointer sits on the input box, the wheel may scroll the input box instead of the transcript. Window-not-focused scrolling and a safe automatic unfocus are still not solved.*
-
-*The same pad is also usable with Google Antigravity, via in-app shortcut remaps (same approach as WorkBuddy / ZCode: do not change the pad map for the app).*
-
-*Other later refinements: short press A is Command+D (Grok Bot Dictate) and hold A is Command+Shift+D (Codex Dictate); X short press is Command+R (refresh); hold Plus about 3 seconds is Command+Enter (Codex Steer); official InputConfig deactivate is hold Minus+Plus 3 seconds; stick deadzone is 0.55. See the open-source repo [mac-control-pad](https://github.com/simoncos/mac-control-pad) for the current map.*
 
 It feels a bit like building Vim for the AI era. I think it's a stopgap, though. Eventually we should be able to move beyond physical keys and external controllers to multimodal input. Real-time two-way voice seems promising. Grok Bot and Codex both support it already, though it's still a little clunky. There could be visual input too, like using gestures to give commands. Maybe even a brain-computer interface someday.
 
