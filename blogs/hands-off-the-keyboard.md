@@ -48,11 +48,11 @@ description: 搬到深圳第三天，我的工作模式发生了又一次大跃�
 
 目前没有解决好的是输入框和整个窗口界面的焦点问题。如果窗口没有 focus，上滑下滑（scroll up / scroll down）其实是不行的。窗口有了焦点，聊天记录的滚动（Page Up / Page Down）在输入框没有焦点时更好用。没有既安全又自动的失焦。未来有待进一步探索。
 
-**更新（2026-12-05）**：焦点问题在输入框有焦点时大部分得到了解决。右摇杆改成了官方 InputConfig 的鼠标滚轮（和鼠标 / 触摸板滚动是同一类事件，不是真的双指手势），我试用后确认了在这个场景下可以滚动。第一次试用后我提出了稍微加快速度（现在是 6）和反转方向（这样更符合直觉）的需求。需要注意的是，如果指针停留在输入框上，滚轮可能会滚动输入框而不是对话记录。窗口没有焦点时的滚动和安全的自动失焦仍然没有解决。
+**更新（2026-12-05）**：*焦点问题在输入框有焦点时大部分得到了解决。右摇杆改成了官方 InputConfig 的鼠标滚轮（和鼠标 / 触摸板滚动是同一类事件，不是真的双指手势），我试用后确认了在这个场景下可以滚动。第一次试用后我提出了稍微加快速度（现在是 6）和反转方向（这样更符合直觉）的需求。需要注意的是，如果指针停留在输入框上，滚轮可能会滚动输入框而不是对话记录。窗口没有焦点时的滚动和安全的自动失焦仍然没有解决。*
 
-同一个手柄现在也可以用于 Google Antigravity，通过应用内快捷键重映射（和 WorkBuddy / ZCode 一样的思路：不改手柄的映射）。
+*同一个手柄现在也可以用于 Google Antigravity，通过应用内快捷键重映射（和 WorkBuddy / ZCode 一样的思路：不改手柄的映射）。*
 
-其他后续优化：短按 A 是 Command+D（Grok Bot Dictate），长按 A 是 Command+Shift+D（Codex Dictate）；X 短按是 Command+R（刷新）；长按 Plus 约 3 秒是 Command+Enter（Codex Steer）；官方 InputConfig 停用是长按 Minus+Plus 3 秒；摇杆死区是 0.55。详细的当前键位映射请看开源仓库 [mac-control-pad](https://github.com/simoncos/mac-control-pad)。
+*其他后续优化：短按 A 是 Command+D（Grok Bot Dictate），长按 A 是 Command+Shift+D（Codex Dictate）；X 短按是 Command+R（刷新）；长按 Plus 约 3 秒是 Command+Enter（Codex Steer）；官方 InputConfig 停用是长按 Minus+Plus 3 秒；摇杆死区是 0.55。详细的当前键位映射请看开源仓库 [mac-control-pad](https://github.com/simoncos/mac-control-pad)。*
 
 这有点像在做 AI 时代的 Vim。但我觉得它只是一个中间方案：未来我们应该不再需要实体按键，也不需要外部控制器，而是走向多模态——不只是语音（实时双向语音也是一个好的方向，grok bot和codex都支持，但还不是特别好用），也可能包含视觉方案（动作指令等）——甚至是更终极的脑机接口。
 
