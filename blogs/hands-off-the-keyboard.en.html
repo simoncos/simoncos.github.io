@@ -23,7 +23,7 @@
       "description": "On my third day after moving to Shenzhen, the way I work took another big leap. I could do over 90% of my input by voice. Getting both hands off the keyboard and trackpad was the n...",
       "inLanguage": "en",
       "dateCreated": "2026-11-29",
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-05",
       "isPartOf": {
         "@id": "https://simoncos.github.io/#website"
       },
@@ -130,8 +130,8 @@
                 <div class="article-meta">
                     <span class="meta-item"><span class="k">Author</span><a href="../about.html" rel="author">Che Zhao</a></span>
                     <span class="meta-item"><span class="k">Created</span><time class="num" datetime="2026-11-29">2026-11-29</time></span>
-                    <span class="meta-item"><span class="k">Updated</span><time class="num" datetime="2026-11-29">2026-11-29</time></span>
-                    <span class="meta-item"><span class="k">Reading</span>4 min</span>
+                    <span class="meta-item"><span class="k">Updated</span><time class="num" datetime="2026-12-05">2026-12-05</time></span>
+                    <span class="meta-item"><span class="k">Reading</span>5 min</span>
                     <span class="meta-item"><span class="k">Translation</span>Grok 4.7</span>
                     <a class="meta-alt" href="hands-off-the-keyboard.html" hreflang="zh-Hans" lang="zh-Hans" data-lang-nav="zh">中文 ↗</a>
                 </div>
@@ -165,6 +165,9 @@
 <figcaption>Labeled diagram of the same preset, held like a Switch</figcaption>
 </figure>
 <p>I'm still working out how to manage focus for the chat input and the window itself. Scroll Up and Scroll Down only work when the window has focus. Once it does, Page Up and Page Down work better for scrolling through the chat history with focus off the chat input. I haven't found a safe way to take focus away from the input automatically. More to explore there.</p>
+<p><strong>Update (2026-12-05)</strong>: The focus issue is now largely solved when the composer is focused. I changed the right stick from Page Up / Page Down keys to official InputConfig Mouse Wheel (the same kind of scroll events as a mouse or trackpad, not a literal two-finger gesture). I tried it and confirmed it scrolls in that scenario. After the first trial I asked for a slightly higher speed (now 6) and for the direction to be reversed because it felt more intuitive. Caveat: if the pointer sits on the input box, the wheel may scroll the input box instead of the transcript. Window-not-focused scrolling and a safe automatic unfocus are still not solved.</p>
+<p>The same pad is also usable with Google Antigravity, via in-app shortcut remaps (same approach as WorkBuddy / ZCode: do not change the pad map for the app).</p>
+<p>Other later refinements: short press A is Command+D (Grok Bot Dictate) and hold A is Command+Shift+D (Codex Dictate); X short press is Command+R (refresh); hold Plus about 3 seconds is Command+Enter (Codex Steer); official InputConfig deactivate is hold Minus+Plus 3 seconds; stick deadzone is 0.55. See the open-source repo <a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a> for the current map.</p>
 <p>It feels a bit like building Vim for the AI era. I think it's a stopgap, though. Eventually we should be able to move beyond physical keys and external controllers to multimodal input. Real-time two-way voice seems promising. Grok Bot and Codex both support it already, though it's still a little clunky. There could be visual input too, like using gestures to give commands. Maybe even a brain-computer interface someday.</p>
 <p>I'm pretty proud of how quickly I came up with both ideas on my own. The iPhone idea came from thinking about the Apple ecosystem and remembering an app I'd played with that turned my iPhone into an air conditioner remote. The Switch idea came from modding posts I'd read and my experience using Switch and Xbox controllers with Steam. I was drawing on things I'd already seen, tried, and learned. AI helped me iterate quickly, and in just a few hours I had two setups I could actually use.</p>
 <p>I've open-sourced the designs, the setup steps, and all the gotchas I ran into along the way. Give the setups a try, and feel free to open a PR at <a href="https://github.com/simoncos/mac-control-pad">mac-control-pad</a>.</p>
@@ -186,7 +189,7 @@
     </main>
     <!-- site-shell:footer:start -->
     <footer class="ftr">
-        <span class="ftr-l"><span>© 2026 simoncos</span><span class="num"><span data-l="en">Updated Nov 29, 2026</span></span></span>
+        <span class="ftr-l"><span>© 2026 simoncos</span><span class="num"><span data-l="en">Updated Dec 5, 2026</span></span></span>
         <span class="ftr-r"><a href="../feed.zh.xml">RSS <span lang="zh-Hans">中文</span></a><a href="../feed.en.xml">RSS EN</a></span>
     </footer>
     <!-- site-shell:footer:end -->
