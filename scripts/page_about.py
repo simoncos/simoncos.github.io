@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_entities import about_name, profile_graph, render_json_ld
 from site_languages import section_path
 
-from site_shell import bi, esc, i18n_attrs, page_config, render_document, render_meta
+from site_shell import bi, esc, i18n_attrs, page_config, render_document, render_meta, versioned_asset
 
 
 from page_common import href_attrs, pick
@@ -29,6 +29,8 @@ def native_name(html: str, name: dict[str, str] | None) -> str:
 def render_about(config: dict[str, Any], site: dict[str, Any], language: str = "en") -> str:
     page = page_config(config, section_path("about.html", language))
     about = site["about"]
+    card = about["contact_card"]
+    card_image = versioned_asset(card["img"])
 
     def paragraph(segments: list[list[str]], lang: str) -> str:
         parts = []
@@ -56,7 +58,8 @@ def render_about(config: dict[str, Any], site: dict[str, Any], language: str = "
         paragraphs.append(f'        <p class="about-p">{body}</p>')
 
     contacts = "".join(
-        f'<a class="contact"{href_attrs(contact["href"])}>{esc(contact["k"])}'
+        f'<a class="contact"{href_attrs(contact["href"])}>'
+        f'{esc(pick(contact.get("label", contact["k"]), language))}'
         '<span class="contact-arrow" aria-hidden="true">↗</span></a>'
         for contact in about["contacts"]
     )
@@ -76,6 +79,18 @@ def render_about(config: dict[str, Any], site: dict[str, Any], language: str = "
         f'<span class="copy-fail">{bi("Copy failed", "复制失败")}</span></span></button>',
         f"        {contacts}",
         "    </section>",
+        '    <details class="about-card">',
+        f'        <summary class="about-card-toggle contact">{bi("Export contact card", "导出名片")}'
+        '<span class="contact-arrow" aria-hidden="true">↓</span></summary>',
+        '        <div class="about-card-preview">',
+        f'            <p>{bi("In WeChat, press and hold the image to save it.", "在微信里长按图片即可保存。")}</p>',
+        f'            <img src="{card_image}" width="{card["width"]}" height="{card["height"]}" '
+        f'alt="{esc(pick({"en": "Contact card with website and WeChat QR codes", "zh": "含个人网站和微信公众号二维码的名片"}, language))}" '
+        'loading="lazy" decoding="async">',
+        f'            <a class="contact" href="{card_image}" download="simoncos-contact-card.png">'
+        f'{bi("Download PNG", "下载 PNG")}<span class="contact-arrow" aria-hidden="true">↓</span></a>',
+        "        </div>",
+        "    </details>",
         *([
             # Che's WeChat official account, the same code as on the talk's last slide.
             '    <figure class="about-wechat">'
@@ -89,12 +104,13 @@ def render_about(config: dict[str, Any], site: dict[str, Any], language: str = "
         config,
         title=("About · simoncos", "关于 · simoncos"),
         description=(
-            "About simoncos: a full-stack builder in Hong Kong, working on AI and data.",
-            "关于 simoncos：在香港的 AI 与数据方向全栈开发者。",
+            "About simoncos: a full-stack builder working on AI and data in Hong Kong and Shenzhen.",
+            "关于 simoncos：在香港和深圳从事 AI 与数据方向的全栈开发。",
         ),
         canonical="about.html",
     )
     head += "\n" + render_json_ld(profile_graph(config, site, language=language, path=page["canonical"]))
+    head += f'\n    <link rel="stylesheet" href="{versioned_asset("src/css/about-card.css")}">'
     return render_document(config, page, head=head, main=main)
 
 

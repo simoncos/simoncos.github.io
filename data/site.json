@@ -1048,8 +1048,8 @@
       "name": "Che Zhao",
       "handle": "simoncos",
       "location": {
-        "en": "Hong Kong",
-        "zh": "香港"
+        "en": "Hong Kong / Shenzhen",
+        "zh": "香港 / 深圳"
       }
     },
     "native_name": {
@@ -1180,6 +1180,11 @@
     },
     "email": "simonzhao1024@gmail.com",
     "wechat_qr": "assets/about/wechat-qr.jpg",
+    "contact_card": {
+      "img": "assets/about/contact-card.png",
+      "width": 1080,
+      "height": 1440
+    },
     "contacts": [
       {
         "k": "LinkedIn",
@@ -1194,6 +1199,14 @@
         "href": "https://github.com/simoncos"
       },
       {
+        "k": "Zhihu",
+        "label": {
+          "en": "Zhihu (in Chinese)",
+          "zh": "知乎"
+        },
+        "href": "https://www.zhihu.com/people/zhao-che"
+      },
+      {
         "k": "RSS",
         "href": {
           "en": "feed.en.xml",
@@ -1202,8 +1215,8 @@
       }
     ],
     "who": {
-      "en": "Che Zhao · 趙澈 · Hong Kong",
-      "zh": "Che Zhao · 趙澈 · 香港"
+      "en": "Che Zhao · 趙澈 · Hong Kong / Shenzhen",
+      "zh": "Che Zhao · 趙澈 · 香港 / 深圳"
     }
   },
   "series": [

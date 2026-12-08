@@ -1,0 +1,38 @@
+.about-card {
+    margin-top: 14px;
+}
+
+.about-card > .about-card-toggle {
+    display: inline-flex;
+    list-style: none;
+    cursor: pointer;
+}
+
+.about-card-toggle::-webkit-details-marker {
+    display: none;
+}
+
+.about-card[open] .about-card-toggle .contact-arrow {
+    transform: rotate(180deg);
+}
+
+.about-card-preview {
+    display: grid;
+    justify-items: start;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.about-card-preview p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.about-card-preview img {
+    display: block;
+    width: min(100%, 360px);
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+}
