@@ -29,8 +29,7 @@ def native_name(html: str, name: dict[str, str] | None) -> str:
 def render_about(config: dict[str, Any], site: dict[str, Any], language: str = "en") -> str:
     page = page_config(config, section_path("about.html", language))
     about = site["about"]
-    card = about["contact_card"]
-    card_image = versioned_asset(card["img"])
+    card_image = versioned_asset(about["contact_card"]["img"])
 
     def paragraph(segments: list[list[str]], lang: str) -> str:
         parts = []
@@ -77,20 +76,10 @@ def render_about(config: dict[str, Any], site: dict[str, Any], language: str = "
         f'<span>{esc(about["email"])}</span><span class="copy-state">'
         f'<span class="copy-idle">{bi("Copy", "复制")}</span><span class="copy-done">{bi("Copied", "已复制")}</span>'
         f'<span class="copy-fail">{bi("Copy failed", "复制失败")}</span></span></button>',
+        f'        <a class="contact" href="{card_image}" download="simoncos-contact-card.png">'
+        f'{bi("Download contact card", "下载名片")}<span class="contact-arrow" aria-hidden="true">↓</span></a>',
         f"        {contacts}",
         "    </section>",
-        '    <details class="about-card">',
-        f'        <summary class="about-card-toggle contact">{bi("Export contact card", "导出名片")}'
-        '<span class="contact-arrow" aria-hidden="true">↓</span></summary>',
-        '        <div class="about-card-preview">',
-        f'            <p>{bi("In WeChat, press and hold the image to save it.", "在微信里长按图片即可保存。")}</p>',
-        f'            <img src="{card_image}" width="{card["width"]}" height="{card["height"]}" '
-        f'alt="{esc(pick({"en": "Contact card with website and WeChat QR codes", "zh": "含个人网站和微信公众号二维码的名片"}, language))}" '
-        'loading="lazy" decoding="async">',
-        f'            <a class="contact" href="{card_image}" download="simoncos-contact-card.png">'
-        f'{bi("Download PNG", "下载 PNG")}<span class="contact-arrow" aria-hidden="true">↓</span></a>',
-        "        </div>",
-        "    </details>",
         *([
             # Che's WeChat official account, the same code as on the talk's last slide.
             '    <figure class="about-wechat">'
@@ -110,7 +99,6 @@ def render_about(config: dict[str, Any], site: dict[str, Any], language: str = "
         canonical="about.html",
     )
     head += "\n" + render_json_ld(profile_graph(config, site, language=language, path=page["canonical"]))
-    head += f'\n    <link rel="stylesheet" href="{versioned_asset("src/css/about-card.css")}">'
     return render_document(config, page, head=head, main=main)
 
 
