@@ -47,23 +47,23 @@ def render_contact_card() -> None:
     draw.text((native_x, 198), about["native_name"]["text"], font=native_font, fill=INK, anchor="lt")
     draw.text((left, 278), about["motto"], font=ImageFont.truetype(SANS, 39), fill=MUTED, anchor="lt")
 
-    y = 372
+    y = 338
     for language, font, line_height, color in (
-        ("zh", ImageFont.truetype(CHINESE, 44), 54, INK),
-        ("en", ImageFont.truetype(SANS, 36), 47, MUTED),
+        ("zh", ImageFont.truetype(CHINESE, 44), 52, INK),
+        ("en", ImageFont.truetype(SANS, 36), 43, MUTED),
     ):
         for paragraph in about["paragraphs"]:
             text = "".join(segment[0] for segment in paragraph[language])
-            if language == "zh" and draw.textlength(text, font=font) > right - left:
-                text = text.replace("，", "，\n")
+            if draw.textlength(text, font=font) > right - left:
+                text = text.replace("，", "，\n") if language == "zh" else text.replace(". ", ".\n", 1)
             for line in wrap(draw, text, font, right - left):
                 draw.text((left, y), line, font=font, fill=color, anchor="lt")
                 y += line_height
             y += 8
         y += 18
 
-    draw.line((left, 754, right, 754), fill=RULE, width=2)
-    draw.text((left, 797), about["email"], font=ImageFont.truetype(SANS, 42), fill=INK, anchor="lt")
+    draw.line((left, 780, right, 780), fill=RULE, width=2)
+    draw.text((left, 818), about["email"], font=ImageFont.truetype(SANS, 42), fill=INK, anchor="lt")
 
     site_qr = qrcode.make(profile_url, box_size=8, border=4).convert("RGB")
     with Image.open(ROOT / about["wechat_qr"]) as source:
