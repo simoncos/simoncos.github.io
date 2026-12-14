@@ -302,9 +302,8 @@
     let float = null;
     let floatImg = null;
     let floatHost = null;
-    function canFloat(event) {
-      return event.pointerType === "mouse" && window.innerWidth >= WIDE;
-    }
+    let loadToken = 0;
+    let penActive = false;
     function floatEl() {
       if (!float) {
         float = document.createElement("div");
@@ -317,15 +316,49 @@
       }
       return float;
     }
-    document.addEventListener("pointerover", (event) => {
-      if (!canFloat(event)) return;
-      const host = event.target?.closest?.("[data-float]");
+    function imageReady(img, src) {
+      return img.getAttribute("src") === src && img.complete && img.naturalWidth > 0;
+    }
+    function showIfCurrent(token, src) {
+      if (token !== loadToken || !float || !floatHost) return;
+      if ((floatHost.getAttribute("data-float") || "") !== src) return;
+      if (!floatImg || !imageReady(floatImg, src)) return;
+      floatImg.style.visibility = "";
+      float.classList.add("on");
+    }
+    function setPreview(src) {
+      const el = floatEl();
+      const img = floatImg;
+      if (!img) return;
+      const token = ++loadToken;
+      if (src && imageReady(img, src)) {
+        floatImg.style.visibility = "";
+        el.classList.add("on");
+        return;
+      }
+      el.classList.remove("on");
+      if (!src) return;
+      img.style.visibility = "hidden";
+      img.onload = () => showIfCurrent(token, src);
+      if (img.getAttribute("src") !== src) {
+        img.removeAttribute("src");
+        img.src = src;
+      }
+      if (imageReady(img, src)) showIfCurrent(token, src);
+    }
+    function enter(target) {
+      const host = target?.closest?.("[data-float]");
       if (!host || host === floatHost) return;
       floatHost = host;
-      const el = floatEl();
-      const src = host.getAttribute("data-float") || "";
-      if (floatImg && floatImg.getAttribute("src") !== src) floatImg.src = src;
-      el.classList.add("on");
+      setPreview(host.getAttribute("data-float") || "");
+    }
+    document.addEventListener("pointerover", (event) => {
+      if (event.pointerType !== "mouse") {
+        penActive = true;
+        return;
+      }
+      if (penActive || window.innerWidth < WIDE) return;
+      enter(event.target);
     });
     document.addEventListener("pointerout", (event) => {
       if (!floatHost || !float) return;
@@ -335,10 +368,25 @@
       float.classList.remove("on");
     });
     window.addEventListener("pointermove", (event) => {
-      if (float && event.pointerType === "mouse") {
+      if (event.pointerType !== "mouse") {
+        penActive = true;
+        return;
+      }
+      if (penActive) {
+        penActive = false;
+        if (window.innerWidth >= WIDE) enter(event.target);
+      }
+      if (float) {
         float.style.transform = `translate3d(${event.clientX + 28}px, ${event.clientY - 130}px, 0)`;
       }
     }, { passive: true });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth < WIDE && float) {
+        floatHost = null;
+        loadToken++;
+        float.classList.remove("on");
+      }
+    });
   }
 
   // src/ts/shell/clipboard.ts
