@@ -303,8 +303,12 @@
     let floatImg = null;
     let floatHost = null;
     let loadToken = 0;
+    let activePointerType = "mouse";
+    function wide() {
+      return window.innerWidth >= WIDE;
+    }
     function canFloat(event) {
-      return event.pointerType === "mouse" && window.innerWidth >= WIDE;
+      return event.pointerType === "mouse" && activePointerType === "mouse" && wide();
     }
     function floatEl() {
       if (!float) {
@@ -318,13 +322,23 @@
       }
       return float;
     }
+    function setImageShown(shown) {
+      if (floatImg) floatImg.style.visibility = shown ? "" : "hidden";
+    }
+    function hidePreview() {
+      floatHost = null;
+      loadToken++;
+      if (float) float.classList.remove("on");
+    }
     function imageReady(img, src) {
       return img.getAttribute("src") === src && img.complete && img.naturalWidth > 0;
     }
     function showIfCurrent(token, src) {
       if (token !== loadToken || !float || !floatHost || !floatImg) return;
+      if (!wide()) return;
       if ((floatHost.getAttribute("data-float") || "") !== src) return;
       if (!imageReady(floatImg, src)) return;
+      setImageShown(true);
       float.classList.add("on");
     }
     function setPreview(src) {
@@ -337,14 +351,17 @@
         return;
       }
       if (imageReady(img, src)) {
+        setImageShown(true);
         el.classList.add("on");
         return;
       }
       el.classList.remove("on");
+      setImageShown(false);
       img.onload = () => showIfCurrent(token, src);
       img.onerror = () => {
         if (token !== loadToken) return;
         el.classList.remove("on");
+        setImageShown(false);
       };
       if (img.getAttribute("src") !== src) {
         img.removeAttribute("src");
@@ -353,6 +370,10 @@
       if (imageReady(img, src)) showIfCurrent(token, src);
     }
     document.addEventListener("pointerover", (event) => {
+      if (event.pointerType !== "mouse") {
+        activePointerType = event.pointerType;
+        return;
+      }
       if (!canFloat(event)) return;
       const host = event.target?.closest?.("[data-float]");
       if (!host || host === floatHost) return;
@@ -367,10 +388,25 @@
       float.classList.remove("on");
     });
     window.addEventListener("pointermove", (event) => {
-      if (float && event.pointerType === "mouse") {
+      if (event.pointerType !== "mouse") {
+        activePointerType = event.pointerType;
+        return;
+      }
+      if (activePointerType !== "mouse") {
+        activePointerType = "mouse";
+        const host = wide() ? event.target?.closest?.("[data-float]") : null;
+        if (host && host !== floatHost) {
+          floatHost = host;
+          setPreview(host.getAttribute("data-float") || "");
+        }
+      }
+      if (float) {
         float.style.transform = `translate3d(${event.clientX + 28}px, ${event.clientY - 130}px, 0)`;
       }
     }, { passive: true });
+    window.addEventListener("resize", () => {
+      if (!wide() && float) hidePreview();
+    });
   }
 
   // src/ts/shell/clipboard.ts
