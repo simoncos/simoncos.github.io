@@ -1061,26 +1061,20 @@
       {
         "en": [
           [
-            "Full-stack developer in AI and data. I care about human and machine learning, as well as "
+            "Full-stack developer in AI and data. I previously worked on commercial media monitoring, speech AI applications, and bank model risk control, and I am now exploring real-world applications of agents across industries. "
           ],
           [
-            "problem solving and design",
-            "psd"
-          ],
-          [
-            "."
+            "Personal work and projects",
+            "work"
           ]
         ],
         "zh": [
           [
-            "AI 与数据方向的全栈开发者，关注人类学习和机器学习，也关注"
+            "AI 与数据方向的全栈开发者，曾从事商业舆情分析、语音AI应用、银行模型风控等领域的工作，目前创业探索智能体在不同行业的实际应用。"
           ],
           [
-            "问题解决和设计",
-            "psd"
-          ],
-          [
-            "。"
+            "个人作品/项目",
+            "work"
           ]
         ]
       },
@@ -1176,6 +1170,13 @@
       "fav_games": {
         "img": "favorites/assets/covers/games.webp",
         "href": "favorites/games.html"
+      },
+      "work": {
+        "img": "gallery/assets/gallery-card-talk-slides.webp",
+        "href": {
+          "en": "gallery.html",
+          "zh": "gallery.zh.html"
+        }
       }
     },
     "email": "simonzhao1024@gmail.com",
