@@ -8,6 +8,7 @@ The motto for this site is "connecting the dots." The site is static and bilingu
 ## Authorship and dates
 
 - [Che Zhao (趙澈) · simoncos](https://simoncos.github.io/about.html): the site's owner and the author of articles unless a different credit is shown.
+- [A Letter to Che at the End of 2026](https://simoncos.github.io/blogs/a-letter-to-che-2026.en.html): AI narration: Codex.
 - [Emerging from the Abyss: An OpenClaw Agent's Self-Narration](https://simoncos.github.io/blogs/emerging-from-abyss.en.html): AI narration: RedPiggy.
 - [Across Three Abysses: Sonnet, Qwen, and GPT-5.4](https://simoncos.github.io/blogs/a-bird-across-models.en.html): AI narration: RedPiggy.
 - [My Personal Knowledge Management System, 2026-03](https://simoncos.github.io/blogs/my-personal-knowledge-management-system-2026-03.en.html): Author: Che Zhao; AI collaboration: RedPiggy.

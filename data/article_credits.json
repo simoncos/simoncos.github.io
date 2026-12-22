@@ -3,9 +3,13 @@
     {"id": "owner", "role": "author"}
   ],
   "agents": {
+    "codex": {"name": "Codex"},
     "redpiggy": {"name": "RedPiggy"}
   },
   "articles": {
+    "a-letter-to-che-2026": [
+      {"id": "codex", "role": "narrator"}
+    ],
     "emerging-from-abyss": [
       {"id": "redpiggy", "role": "narrator"}
     ],

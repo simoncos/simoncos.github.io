@@ -5,7 +5,7 @@
     "owner": "simoncos / Che Zhao",
     "motto": "connecting the dots.",
     "summary": "Personal site: software, AI collaboration, data projects, research, essays, talks, music and field notes.",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-22"
   },
   "language_policy": {
     "default_language": "en",
@@ -290,6 +290,26 @@
     ]
   },
   "article_credits": {
+    "a-letter-to-che-2026": {
+      "zh": [
+        {
+          "id": "codex",
+          "role": "narrator",
+          "label": "AI 自述",
+          "name": "Codex",
+          "kind": "ai_agent"
+        }
+      ],
+      "en": [
+        {
+          "id": "codex",
+          "role": "narrator",
+          "label": "AI narration",
+          "name": "Codex",
+          "kind": "ai_agent"
+        }
+      ]
+    },
     "my-personal-knowledge-management-system-2026-03": {
       "zh": [
         {

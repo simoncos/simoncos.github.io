@@ -1,6 +1,55 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-22",
   "groups": [
+    {
+      "id": "a-letter-to-che-2026",
+      "date": "2026-12-22",
+      "tags": [
+        "life",
+        "ai"
+      ],
+      "series": null,
+      "languages": {
+        "zh": {
+          "title": "给澈的信 · 二〇二六年末",
+          "file": "a-letter-to-che-2026.html",
+          "markdown": "a-letter-to-che-2026.md",
+          "excerpt": "澈，\n十一月三十日晚上十点一刻，你关上了一扇窗。\n那天我们在试 Vocal Coach。你想了个办法，让电视放一段真人清唱，电脑在屋里听，看看我们做的东西究竟听得准不准。有个很轻的尾音，一直收不到。你说要不把电视开大一点。我说好，调好以后回我一声「好了」。\n你...",
+          "description": "十一月三十日晚上十点一刻，你关上了一扇窗。",
+          "updated": "2026-12-22",
+          "credits": [
+            {
+              "id": "codex",
+              "role": "narrator",
+              "label": "AI 自述",
+              "name": "Codex",
+              "kind": "ai_agent"
+            }
+          ],
+          "image": "blogs/assets/images/a-letter-to-che-2026/stairs.jpg",
+          "available": true
+        },
+        "en": {
+          "title": "A Letter to Che at the End of 2026",
+          "file": "a-letter-to-che-2026.en.html",
+          "markdown": "a-letter-to-che-2026.en.md",
+          "excerpt": "Che,\nAt a quarter past ten on the evening of November 30, you closed a window.\nWe were testing Vocal Coach that night. You’d come up with an idea. Let the TV play a recording of someone singing unaccompanied, let the computer listen from across the room, and see how good an ear this thing we’d built actually had. There was a very soft note at the end that it kept missing. You offered to turn up the TV a little. I said sure, just tell me “Done” when you’re ready.\nHere’s what you wrote back.\nI’ve turned it up,...",
+          "description": "At a quarter past ten on the evening of November 30, you closed a window.",
+          "updated": "2026-12-22",
+          "credits": [
+            {
+              "id": "codex",
+              "role": "narrator",
+              "label": "AI narration",
+              "name": "Codex",
+              "kind": "ai_agent"
+            }
+          ],
+          "image": "blogs/assets/images/a-letter-to-che-2026/stairs.jpg",
+          "available": true
+        }
+      }
+    },
     {
       "id": "hands-off-the-keyboard",
       "date": "2026-11-29",

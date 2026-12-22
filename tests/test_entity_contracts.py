@@ -91,7 +91,9 @@ class EntityContracts(unittest.TestCase):
                         ai_only.add(group["id"])
                         self.assertEqual(people, [])
                         self.assertNotIn("author", article)
-        self.assertEqual(ai_only, {"emerging-from-abyss", "a-bird-across-models"})
+                        if group["id"] == "a-letter-to-che-2026":
+                            self.assertEqual([credit["name"] for credit in entry["credits"]], ["Codex"])
+        self.assertEqual(ai_only, {"emerging-from-abyss", "a-bird-across-models", "a-letter-to-che-2026"})
 
     def test_json_ld_titles_cannot_close_script_or_inject_markup(self):
         malicious = {'headline': '</script><img src=x onerror="alert(1)"> & \u2028'}
