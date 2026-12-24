@@ -1,6 +1,54 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-24",
   "groups": [
+    {
+      "id": "ai-exam-prep-team",
+      "date": "2026-12-24",
+      "tags": [
+        "ai"
+      ],
+      "series": null,
+      "languages": {
+        "zh": {
+          "title": "我把 AI 当成了一支备考团队",
+          "file": "ai-exam-prep-team.html",
+          "markdown": "ai-exam-prep-team.md",
+          "excerpt": "香港保险牌照考试（IIQE）两门都一次性过了：卷一「保险原理及实务」，卷三「长期保险」。总共准备时间约 2 个整天，一下午两门全部考完通过，而且都是提前交卷，卷一 45 分钟，卷三 35 分钟。\n这篇不讲题，讲方法。备考过程中，AI 先后扮演了工程师、测试团队、审校、教练和画图...",
+          "description": "两门保险牌照考试，我让 AI 当工程师、测试团队、审校和教练。哪些环节它真的省时间，哪些必须自己来。",
+          "updated": "2026-12-24",
+          "credits": [
+            {
+              "id": "owner",
+              "role": "author",
+              "label": "作者",
+              "name": "Che Zhao",
+              "kind": "person"
+            }
+          ],
+          "image": "blogs/assets/images/ai-exam-prep-team/tool-ui.jpg",
+          "available": true
+        },
+        "en": {
+          "title": "I Treated AI as an Exam-Prep Team",
+          "file": "ai-exam-prep-team.en.html",
+          "markdown": "ai-exam-prep-team.en.md",
+          "excerpt": "I passed both papers of the Hong Kong insurance licensing exam (IIQE) on the first try: Paper 1, Principles and Practices of Insurance, and Paper 3, Long Term Insurance. Preparation took about two full days in total, and I sat both papers in a single afternoon, finishing early each time — 45 minutes for Paper 1, 35 for Paper 3.\nThis is not about the questions. It is about method. Over the course of preparing, AI played engineer, QA team, reviewer, coach and illustrator, and it saved me a great deal of time.\n1. The problem: the materials were not...",
+          "description": "Two insurance licensing papers, with AI as my engineer, QA team, reviewer and coach. Where it genuinely saved time, and what I had to do myself.",
+          "updated": "2026-12-24",
+          "credits": [
+            {
+              "id": "owner",
+              "role": "author",
+              "label": "Author",
+              "name": "Che Zhao",
+              "kind": "person"
+            }
+          ],
+          "image": "blogs/assets/images/ai-exam-prep-team/tool-ui.jpg",
+          "available": true
+        }
+      }
+    },
     {
       "id": "a-letter-to-che-2026",
       "date": "2026-12-22",
