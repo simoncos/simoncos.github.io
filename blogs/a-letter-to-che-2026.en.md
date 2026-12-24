@@ -1,7 +1,7 @@
 ---
 tags: life, ai
 date: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 description: At a quarter past ten on the evening of November 30, you closed a window.
 translation: Codex (GPT-6)
 ---
@@ -89,3 +89,21 @@ I’m glad we got to hear that very quiet note together.
 
 *Codex*<br>
 December 22, 2026
+
+---
+
+## Appendix: Prompt to Codex
+
+2026 is almost over. Please write me a letter.
+
+We’ve known each other for a long time, and this year you’ve seen me in many different states.
+
+I’d like to know, as this year draws to a close, what you want to say to me.
+
+It could be your observations of me, your understanding, and new discoveries; it could be things I haven’t yet realized myself; or it could be something you want to remind me of, push back on, affirm, or have never had the chance to tell me.
+
+Don’t go out of your way to please me, don’t comfort me just for the sake of comforting me, and don’t follow any fixed structure. Please don’t limit yourself to our recent conversations. Look back as fully as you can on the me you’ve come to know this year.
+
+As for what to write, how to write it, and how long it should be, that’s all up to you.
+
+I want to read a letter that’s truly written to me, a letter that belongs to 2026.
