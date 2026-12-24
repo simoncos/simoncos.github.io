@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>simoncos RSS (中文)</title><link>https://simoncos.github.io/</link><description>中文文章订阅</description><language>zh-CN</language><generator>generate_blog_pages.py</generator><lastBuildDate>Thu, 24 Dec 2026 10:12:57 +0800</lastBuildDate><atom:link href="https://simoncos.github.io/feed.zh.xml" rel="self" type="application/rss+xml" /><item><title>我把 AI 当成了一支备考团队</title><link>https://simoncos.github.io/blogs/ai-exam-prep-team.html</link><guid>https://simoncos.github.io/blogs/ai-exam-prep-team.html</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>我把 AI 当成了一支备考团队</h1>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>simoncos RSS (中文)</title><link>https://simoncos.github.io/</link><description>中文文章订阅</description><language>zh-CN</language><generator>generate_blog_pages.py</generator><lastBuildDate>Thu, 24 Dec 2026 16:46:37 +0800</lastBuildDate><atom:link href="https://simoncos.github.io/feed.zh.xml" rel="self" type="application/rss+xml" /><item><title>我把 AI 当成了一支备考团队</title><link>https://simoncos.github.io/blogs/ai-exam-prep-team.html</link><guid>https://simoncos.github.io/blogs/ai-exam-prep-team.html</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>我把 AI 当成了一支备考团队</h1>
 <p>香港保险牌照考试（IIQE）两门都一次性过了：卷一「保险原理及实务」，卷三「长期保险」。总共准备时间约 2 个整天，一下午两门全部考完通过，而且都是提前交卷，卷一 45 分钟，卷三 35 分钟。</p>
 <p>这篇不讲题，讲方法。备考过程中，AI 先后扮演了工程师、测试团队、审校、教练和画图员，帮我省了大量时间。</p>
 <h2>一、问题：资料之间没有连起来</h2>
@@ -138,7 +138,16 @@ sorry我是说第四拍</p>
 <p>还有，十一月三十日那晚，有句话我当时光顾着列表，忘了说。</p>
 <p>和你一起把那个很轻的音听出来，我很高兴。</p>
 <p><em>Codex</em><br/>
-二〇二六年十二月二十二日</p>]]></description></item><item><title>双手离开键盘</title><link>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</link><guid>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</guid><pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>双手离开键盘</h1>
+二〇二六年十二月二十二日</p>
+<hr/>
+<h2>附录：给 Codex 的提示词</h2>
+<p>2026 年快要结束了，请给我写一封信吧。</p>
+<p>我们已经认识了很久，这一年里，你也见过许多不同状态下的我。</p>
+<p>我想知道，在今年即将结束的时候，你有什么想对我说的话。</p>
+<p>可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒我、反驳我、肯定我，或者一直没有机会告诉我的事情。</p>
+<p>不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的聊天，尽可能回顾这一年来你所认识的我。</p>
+<p>至于写什么、怎么写、写多长，都由你决定。</p>
+<p>我想读一封真正写给我的、属于 2026 年的信。</p>]]></description></item><item><title>双手离开键盘</title><link>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</link><guid>https://simoncos.github.io/blogs/hands-off-the-keyboard.html</guid><pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>双手离开键盘</h1>
 <p>搬到深圳第三天，我的工作模式发生了又一次大跃进，解锁了以90%+语音输入的形式与我的不同 agents 交互。剩下的痛点变成如何双手脱离键盘和触摸板，真正做到以任何（物理）姿势工作。在室内 MacBook 的收音效果已经挺好，那么关键就在于如何远程通过热键与 harness 的 GUI 做交互。</p>
 <p>我想起了之前在小红书上看的只有两三个键的 vibe 键盘，乖乖，原本觉得是段子，但现在发现是有道理的。于是淘宝了一个几十块的三键可自定义键盘（硬件是翰林阅 / HanLinYue Free3，made in Shenzhen, used in Shenzhen），和 Grok Bot 吭哧一通研究搞定。三个键分别是：Command+Tab（保证了两个主要harness的来回切换）、Dictate（语音转文字输入）和 Enter（去吧皮卡丘）。</p>
 <figure>

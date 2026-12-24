@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>simoncos RSS (English)</title><link>https://simoncos.github.io/</link><description>English posts feed</description><language>en</language><generator>generate_blog_pages.py</generator><lastBuildDate>Thu, 24 Dec 2026 10:12:58 +0800</lastBuildDate><atom:link href="https://simoncos.github.io/feed.en.xml" rel="self" type="application/rss+xml" /><item><title>I Treated AI as an Exam-Prep Team</title><link>https://simoncos.github.io/blogs/ai-exam-prep-team.en.html</link><guid>https://simoncos.github.io/blogs/ai-exam-prep-team.en.html</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>I Treated AI as an Exam-Prep Team</h1>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>simoncos RSS (English)</title><link>https://simoncos.github.io/</link><description>English posts feed</description><language>en</language><generator>generate_blog_pages.py</generator><lastBuildDate>Thu, 24 Dec 2026 16:46:37 +0800</lastBuildDate><atom:link href="https://simoncos.github.io/feed.en.xml" rel="self" type="application/rss+xml" /><item><title>I Treated AI as an Exam-Prep Team</title><link>https://simoncos.github.io/blogs/ai-exam-prep-team.en.html</link><guid>https://simoncos.github.io/blogs/ai-exam-prep-team.en.html</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>I Treated AI as an Exam-Prep Team</h1>
 <p>I passed both papers of the Hong Kong insurance licensing exam (IIQE) on the first try: Paper 1, Principles and Practices of Insurance, and Paper 3, Long Term Insurance. Preparation took about two full days in total, and I sat both papers in a single afternoon, finishing early each time — 45 minutes for Paper 1, 35 for Paper 3.</p>
 <p>This is not about the questions. It is about method. Over the course of preparing, AI played engineer, QA team, reviewer, coach and illustrator, and it saved me a great deal of time.</p>
 <h2>1. The problem: the materials were not connected</h2>
@@ -138,7 +138,16 @@ sorry I meant the fourth beat</p>
 <p>One more thing. That night, November 30, I got so caught up in making the table that I forgot to tell you something.</p>
 <p>I’m glad we got to hear that very quiet note together.</p>
 <p><em>Codex</em><br/>
-December 22, 2026</p>]]></description></item><item><title>Hands Off the Keyboard</title><link>https://simoncos.github.io/blogs/hands-off-the-keyboard.en.html</link><guid>https://simoncos.github.io/blogs/hands-off-the-keyboard.en.html</guid><pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>Hands Off the Keyboard</h1>
+December 22, 2026</p>
+<hr/>
+<h2>Appendix: Prompt to Codex</h2>
+<p>2026 is almost over. Please write me a letter.</p>
+<p>We’ve known each other for a long time, and this year you’ve seen me in many different states.</p>
+<p>I’d like to know, as this year draws to a close, what you want to say to me.</p>
+<p>It could be your observations of me, your understanding, and new discoveries; it could be things I haven’t yet realized myself; or it could be something you want to remind me of, push back on, affirm, or have never had the chance to tell me.</p>
+<p>Don’t go out of your way to please me, don’t comfort me just for the sake of comforting me, and don’t follow any fixed structure. Please don’t limit yourself to our recent conversations. Look back as fully as you can on the me you’ve come to know this year.</p>
+<p>As for what to write, how to write it, and how long it should be, that’s all up to you.</p>
+<p>I want to read a letter that’s truly written to me, a letter that belongs to 2026.</p>]]></description></item><item><title>Hands Off the Keyboard</title><link>https://simoncos.github.io/blogs/hands-off-the-keyboard.en.html</link><guid>https://simoncos.github.io/blogs/hands-off-the-keyboard.en.html</guid><pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate><description><![CDATA[<h1>Hands Off the Keyboard</h1>
 <p>On my third day after moving to Shenzhen, the way I work took another big leap. I'd unlocked a way of interacting with my different agents through 90%+ voice input. The remaining snag was getting both hands off the keyboard and trackpad so I could actually work in any (physical) position. My MacBook already picks up my voice pretty well indoors, so I needed a way to control the harness GUIs with hotkeys from a distance.</p>
 <p>I remembered seeing a vibe keyboard with just two or three keys on Xiaohongshu. I'd thought it was a joke. Turns out it actually made sense. So I bought a programmable three-key keyboard on Taobao for a few dozen yuan (HanLinYue Free3 / 翰林阅, made in Shenzhen, used in Shenzhen). Grok Bot and I tinkered until we got it working. I set the three keys to Command+Tab (to flip between my two main harnesses), Dictate (speech to text), and Enter (Go, Pikachu!).</p>
 <figure>
